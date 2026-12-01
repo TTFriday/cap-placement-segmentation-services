@@ -1,0 +1,1241 @@
+{
+ "files": [
+  {
+   "published_path": "DATA_SOURCES.md",
+   "published_sha256": "79b114bd34f235affa2b6795872808c51d31fcfdab4f6fcb53b1c06ed2f2c539",
+   "source_path": null,
+   "source_sha256": null,
+   "transformation": "generated"
+  },
+  {
+   "published_path": "README.md",
+   "published_sha256": "2a5cb7e4d7bc049bb5820522cfcf9fa39250dfd2275f3b677bd5f065cde8b544",
+   "source_path": null,
+   "source_sha256": null,
+   "transformation": "generated"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "THIRD_PARTY_NOTICES/DATASET_LICENSE.md",
+   "published_sha256": "16bc70a60ffe68cb657ef85f2edde966bae510a8c1634b6edced8785a82a43f2",
+   "source_path": "THIRD_PARTY_NOTICES/DATASET_LICENSE.md",
+   "source_sha256": "16bc70a60ffe68cb657ef85f2edde966bae510a8c1634b6edced8785a82a43f2",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/calibration_ref.done.json",
+   "published_sha256": "9b31b8028ef0f061e9256f2ab1a24fc4ad33862525bef577fc71f611179af0b0",
+   "source_path": "experiment_coco_v1_v4/calibration_ref.done.json",
+   "source_sha256": "9b31b8028ef0f061e9256f2ab1a24fc4ad33862525bef577fc71f611179af0b0",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/calibration_ref.run.json",
+   "published_sha256": "082cb81b7cb186050779fcc6f064c7aea1f24956956f5c6ea0ea4712c4103728",
+   "source_path": "experiment_coco_v1_v4/calibration_ref.run.json",
+   "source_sha256": "082cb81b7cb186050779fcc6f064c7aea1f24956956f5c6ea0ea4712c4103728",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_early.done.json",
+   "published_sha256": "de9a55a7a50db2e802d1b36bbb35c64c77b323465c8540a884b514bd5817f880",
+   "source_path": "experiment_coco_v1_v4/locked_early.done.json",
+   "source_sha256": "de9a55a7a50db2e802d1b36bbb35c64c77b323465c8540a884b514bd5817f880",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_early.run.json",
+   "published_sha256": "3fa2bcfe407cdff87fbac13b970fe68500f2282df823c29703dc2423e1d14246",
+   "source_path": "experiment_coco_v1_v4/locked_early.run.json",
+   "source_sha256": "3fa2bcfe407cdff87fbac13b970fe68500f2282df823c29703dc2423e1d14246",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_evaluation.json",
+   "published_sha256": "eb8b8371b23e664ce53a3915301b2be1934cd25ce251bae936f0347f06015d5a",
+   "source_path": "experiment_coco_v1_v4/locked_evaluation.json",
+   "source_sha256": "eb8b8371b23e664ce53a3915301b2be1934cd25ce251bae936f0347f06015d5a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_late.done.json",
+   "published_sha256": "6885f5a204d9bb2970eba13680e2dedc9e0d02c28615be71b4afc59ea8b33e6a",
+   "source_path": "experiment_coco_v1_v4/locked_late.done.json",
+   "source_sha256": "6885f5a204d9bb2970eba13680e2dedc9e0d02c28615be71b4afc59ea8b33e6a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_late.run.json",
+   "published_sha256": "a539449e0887bcf801b26126f522c3bd21721bbe9c959fed31fab2336810d494",
+   "source_path": "experiment_coco_v1_v4/locked_late.run.json",
+   "source_sha256": "a539449e0887bcf801b26126f522c3bd21721bbe9c959fed31fab2336810d494",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_prefix_check.done.json",
+   "published_sha256": "2377ae1c8cff9ad6ce38e973df37c7bfd733acccca40ee3a5abe560bf750e520",
+   "source_path": "experiment_coco_v1_v4/locked_prefix_check.done.json",
+   "source_sha256": "2377ae1c8cff9ad6ce38e973df37c7bfd733acccca40ee3a5abe560bf750e520",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_prefix_check.run.json",
+   "published_sha256": "ea8bce3f1e1eec71e9fef8dd67c94404f51de4221e2d50d105fd0105c7d7b824",
+   "source_path": "experiment_coco_v1_v4/locked_prefix_check.run.json",
+   "source_sha256": "ea8bce3f1e1eec71e9fef8dd67c94404f51de4221e2d50d105fd0105c7d7b824",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_ref.done.json",
+   "published_sha256": "03a2f1cb16fcae4b81731c06610220ff6cb01d205fd3ee5b01e23a1b76e2dfa6",
+   "source_path": "experiment_coco_v1_v4/locked_ref.done.json",
+   "source_sha256": "03a2f1cb16fcae4b81731c06610220ff6cb01d205fd3ee5b01e23a1b76e2dfa6",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_ref.run.json",
+   "published_sha256": "7b92cd8beda70d6f8521de6c2d5c93611baa4827c8dd9151afc165988ee02e8d",
+   "source_path": "experiment_coco_v1_v4/locked_ref.run.json",
+   "source_sha256": "7b92cd8beda70d6f8521de6c2d5c93611baa4827c8dd9151afc165988ee02e8d",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_score.done.json",
+   "published_sha256": "cf934c77a40ed74e7d4e5491315cfc2f584d87c31e76bf55664fff0e9ddc1836",
+   "source_path": "experiment_coco_v1_v4/locked_score.done.json",
+   "source_sha256": "cf934c77a40ed74e7d4e5491315cfc2f584d87c31e76bf55664fff0e9ddc1836",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/locked_score.run.json",
+   "published_sha256": "2465f58805fd72ef9dc868cf063b9bfe1467aaa886aa302cf1e68800689d437b",
+   "source_path": "experiment_coco_v1_v4/locked_score.run.json",
+   "source_sha256": "2465f58805fd72ef9dc868cf063b9bfe1467aaa886aa302cf1e68800689d437b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/manifest.json",
+   "published_sha256": "d33e75235a4d2afcf38cdc746fafb40fca38b07d883e98d1b3c14fe92960651c",
+   "source_path": "experiment_coco_v1_v4/manifest.json",
+   "source_sha256": "46afd4c0ece1a3c95ae9b9ab755a0e86d9f5eae3ccbffe33539ab22e2f5ceeb4",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/policy.json",
+   "published_sha256": "aa45a7830bab66d4f8ed079ec870e5a33310d6c353c3ca90475d7a39631db8e5",
+   "source_path": "experiment_coco_v1_v4/policy.json",
+   "source_sha256": "aa45a7830bab66d4f8ed079ec870e5a33310d6c353c3ca90475d7a39631db8e5",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/smoke.json",
+   "published_sha256": "c639ad1c03e4701679bd74e7fe8fc3f55682ba7028cfa806faf99f6acff54be6",
+   "source_path": "experiment_coco_v1_v4/smoke.json",
+   "source_sha256": "c639ad1c03e4701679bd74e7fe8fc3f55682ba7028cfa806faf99f6acff54be6",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_report.json",
+   "published_sha256": "e692783fa85534820df01afd044d628c2f39b2dbe929b693cf9da2df88c68a88",
+   "source_path": "experiment_coco_v1_v4/timing_report.json",
+   "source_sha256": "e692783fa85534820df01afd044d628c2f39b2dbe929b693cf9da2df88c68a88",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session1.json",
+   "published_sha256": "f4eda964733423daae8d5edc7cfc39c695e80dc088d6f343e90312917f9dc3bb",
+   "source_path": "experiment_coco_v1_v4/timing_session1.json",
+   "source_sha256": "f4eda964733423daae8d5edc7cfc39c695e80dc088d6f343e90312917f9dc3bb",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session1_attempt_61038da165a24a1e9bfc78f724c8840a/observations.json",
+   "published_sha256": "237b87e90ee31fd9b30984e1479b0deb8140db88210182a328c892dda7a096b5",
+   "source_path": "experiment_coco_v1_v4/timing_session1_attempt_61038da165a24a1e9bfc78f724c8840a/observations.json",
+   "source_sha256": "2f0bb1ecda9547e0c7cc59e2fccc80f1893e216fb454a68ed46fdf82bb5fb342",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session1_attempt_61038da165a24a1e9bfc78f724c8840a/start.json",
+   "published_sha256": "bb91971070378cc1db34ac8964b7f0b232154d608877655e6ab3e182f4723a0c",
+   "source_path": "experiment_coco_v1_v4/timing_session1_attempt_61038da165a24a1e9bfc78f724c8840a/start.json",
+   "source_sha256": "bb91971070378cc1db34ac8964b7f0b232154d608877655e6ab3e182f4723a0c",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session2.json",
+   "published_sha256": "d5e811a1f3b60fe599ebe65b4a816bb9f00cfaaa975ffefa1bca40218bf1fd9b",
+   "source_path": "experiment_coco_v1_v4/timing_session2.json",
+   "source_sha256": "d5e811a1f3b60fe599ebe65b4a816bb9f00cfaaa975ffefa1bca40218bf1fd9b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session2_attempt_5a171dedf3364475ad5cc123222418a1/observations.json",
+   "published_sha256": "e977d3b76175fd597660e32817d698b39b73ca639c939f2ba69ade97c9175dd5",
+   "source_path": "experiment_coco_v1_v4/timing_session2_attempt_5a171dedf3364475ad5cc123222418a1/observations.json",
+   "source_sha256": "bf6cb19245393b36d3ffff30aca43457ca6331a95312a9aef7bec8357ed60799",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session2_attempt_5a171dedf3364475ad5cc123222418a1/start.json",
+   "published_sha256": "1f9f791cf8c50f8a77308efaa0cd6499539e5cfa3ed622ddd8cba0e530301d1f",
+   "source_path": "experiment_coco_v1_v4/timing_session2_attempt_5a171dedf3364475ad5cc123222418a1/start.json",
+   "source_sha256": "1f9f791cf8c50f8a77308efaa0cd6499539e5cfa3ed622ddd8cba0e530301d1f",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session3.json",
+   "published_sha256": "6a46a16b5fcbfcf93cf2bac297cf878ad1b871cbf66137bbcac6b619f68b4f2a",
+   "source_path": "experiment_coco_v1_v4/timing_session3.json",
+   "source_sha256": "6a46a16b5fcbfcf93cf2bac297cf878ad1b871cbf66137bbcac6b619f68b4f2a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session3_attempt_56fe1695709f432c8a72d62026082cb8/observations.json",
+   "published_sha256": "39998d360b9757c6b06fc4720d6fe0796c9b89e799adb670bf2eb0b5a49f98c2",
+   "source_path": "experiment_coco_v1_v4/timing_session3_attempt_56fe1695709f432c8a72d62026082cb8/observations.json",
+   "source_sha256": "cf3e712cdb4908907ef5b0c978380065132ccaf324dbb4d536fe8597d6e3ce38",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session3_attempt_56fe1695709f432c8a72d62026082cb8/start.json",
+   "published_sha256": "1ce771091c7966f25b0e9698a0aae6023701349577990a35d54e1b1a1cbd04f8",
+   "source_path": "experiment_coco_v1_v4/timing_session3_attempt_56fe1695709f432c8a72d62026082cb8/start.json",
+   "source_sha256": "1ce771091c7966f25b0e9698a0aae6023701349577990a35d54e1b1a1cbd04f8",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session4.json",
+   "published_sha256": "8020721a32c6c86703bf10ead09fa2c79ed50dc7bb93f61109cb83c187050c6b",
+   "source_path": "experiment_coco_v1_v4/timing_session4.json",
+   "source_sha256": "8020721a32c6c86703bf10ead09fa2c79ed50dc7bb93f61109cb83c187050c6b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session4_attempt_ae7f6e860be84ca9b3a1d23eab407308/observations.json",
+   "published_sha256": "7af59e25a45fe8e9580e762f1a887f80a9ad9bbffd3ace6bad997e22814b2925",
+   "source_path": "experiment_coco_v1_v4/timing_session4_attempt_ae7f6e860be84ca9b3a1d23eab407308/observations.json",
+   "source_sha256": "c03d10b312affedc3567e1b64195423e36eb2f3eadcd76426c7104024eb434d6",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session4_attempt_ae7f6e860be84ca9b3a1d23eab407308/start.json",
+   "published_sha256": "315780dfdaeff1cf9634d82e7d7823b88c3af63aa1495d0b4a8f20743a451c16",
+   "source_path": "experiment_coco_v1_v4/timing_session4_attempt_ae7f6e860be84ca9b3a1d23eab407308/start.json",
+   "source_sha256": "315780dfdaeff1cf9634d82e7d7823b88c3af63aa1495d0b4a8f20743a451c16",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session5.json",
+   "published_sha256": "6e0561486752dfd70fd4ec971605b588e612a87a1598eb9bc0bd995ec538cae5",
+   "source_path": "experiment_coco_v1_v4/timing_session5.json",
+   "source_sha256": "6e0561486752dfd70fd4ec971605b588e612a87a1598eb9bc0bd995ec538cae5",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session5_attempt_6143fe7f0adc42f385bfdec91d203552/observations.json",
+   "published_sha256": "76492d0e264e669bcbf47fbf6c1f3f995a4ef3d927490feddeaafa9ca3fa2ef5",
+   "source_path": "experiment_coco_v1_v4/timing_session5_attempt_6143fe7f0adc42f385bfdec91d203552/observations.json",
+   "source_sha256": "5aa618a95bde324ab1c470d2a4668a43e6c66f8e03b18406bb5529d7ad41c093",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_coco_v1_v4/timing_session5_attempt_6143fe7f0adc42f385bfdec91d203552/start.json",
+   "published_sha256": "e9d1f16c99d341432e6d7aaf0e1130c64851b0736626c06e065d5f259248be5b",
+   "source_path": "experiment_coco_v1_v4/timing_session5_attempt_6143fe7f0adc42f385bfdec91d203552/start.json",
+   "source_sha256": "e9d1f16c99d341432e6d7aaf0e1130c64851b0736626c06e065d5f259248be5b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/capacity.json",
+   "published_sha256": "4db42643abb62cc23b2ad563e50d17aca188e185d87ee6e6923a46489d9a3cc0",
+   "source_path": "experiment_leaf_timing_v3/capacity.json",
+   "source_sha256": "4db42643abb62cc23b2ad563e50d17aca188e185d87ee6e6923a46489d9a3cc0",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session1.json",
+   "published_sha256": "d7495a5c23d05fb31f282f78296e9f049b9a1775353674931af7ef94f82172a9",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session1.json",
+   "source_sha256": "d7495a5c23d05fb31f282f78296e9f049b9a1775353674931af7ef94f82172a9",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session1_attempt_d0dcd808686745c28827c869463a9b25/start.json",
+   "published_sha256": "916f864c8390c5db983b30a4d5224220837eacef09b456ed83420bfeea6dde89",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session1_attempt_d0dcd808686745c28827c869463a9b25/start.json",
+   "source_sha256": "916f864c8390c5db983b30a4d5224220837eacef09b456ed83420bfeea6dde89",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session2.json",
+   "published_sha256": "b03d338f294b60794633ea567770536b65ce81e77cb2c69e21b582977269463a",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session2.json",
+   "source_sha256": "b03d338f294b60794633ea567770536b65ce81e77cb2c69e21b582977269463a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session2_attempt_3a78d03b4f094da98889762acb32584e/start.json",
+   "published_sha256": "1069f47ca7b79226cfd221a07be0d56842130712816a4d3004a1f5b886d846a7",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session2_attempt_3a78d03b4f094da98889762acb32584e/start.json",
+   "source_sha256": "1069f47ca7b79226cfd221a07be0d56842130712816a4d3004a1f5b886d846a7",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session3.json",
+   "published_sha256": "431d3a69afe832419e57f4fe4f69f2490bc54195d63a542669be118835f02d97",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session3.json",
+   "source_sha256": "431d3a69afe832419e57f4fe4f69f2490bc54195d63a542669be118835f02d97",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session3_attempt_62dc16591b8a4ae79d953d5f84889024/start.json",
+   "published_sha256": "cfa4c4785c7d5237d26e2456b73889125c8b9af1526e5431cb669bd50429b731",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session3_attempt_62dc16591b8a4ae79d953d5f84889024/start.json",
+   "source_sha256": "cfa4c4785c7d5237d26e2456b73889125c8b9af1526e5431cb669bd50429b731",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session4.json",
+   "published_sha256": "0f9a6edc3185d71fb6f4de6b5b12c74ca2db543d83003a5e4157db7a4077b8ac",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session4.json",
+   "source_sha256": "0f9a6edc3185d71fb6f4de6b5b12c74ca2db543d83003a5e4157db7a4077b8ac",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session4_attempt_1e96fb62e87642c98452d49a8a2050b9/start.json",
+   "published_sha256": "a76fd14dcf7126b56933e5bd1552e64e2b7a608ce89e3d3493c80895e1226607",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session4_attempt_1e96fb62e87642c98452d49a8a2050b9/start.json",
+   "source_sha256": "a76fd14dcf7126b56933e5bd1552e64e2b7a608ce89e3d3493c80895e1226607",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session5.json",
+   "published_sha256": "2a6c5fd5f409c25d2a57da0559dfc3a7d4b2754485edfb92232bac9e75e57dab",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session5.json",
+   "source_sha256": "2a6c5fd5f409c25d2a57da0559dfc3a7d4b2754485edfb92232bac9e75e57dab",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cpu_bridge_session5_attempt_261da69fa9474d1c8c2a947ae7389880/start.json",
+   "published_sha256": "7ea46c2789f3c09becc64b561c37d7e2a87f4f76244e7d1ebf7134d3816d391d",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cpu_bridge_session5_attempt_261da69fa9474d1c8c2a947ae7389880/start.json",
+   "source_sha256": "7ea46c2789f3c09becc64b561c37d7e2a87f4f76244e7d1ebf7134d3816d391d",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session1.json",
+   "published_sha256": "0581aa8b31f42a922dcb6c62574fcd202fdff10523266089305d17e530320790",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session1.json",
+   "source_sha256": "8d6e0d7a2b6235f3aa8dae3cb05d33529c86649d3a22c82b1752eb8dc93d5ea4",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session1_attempt_4d7ddc3e69354063824767f9ca6d93e3/start.json",
+   "published_sha256": "1502fe90b1f2f979e9547382071594819c082992a50f6930e65e6b5d4be96e4f",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session1_attempt_4d7ddc3e69354063824767f9ca6d93e3/start.json",
+   "source_sha256": "1502fe90b1f2f979e9547382071594819c082992a50f6930e65e6b5d4be96e4f",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session2.json",
+   "published_sha256": "d1477d8afb5ec53b256842ae194f27bf561d04f8618461993df7d1d9b72ae936",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session2.json",
+   "source_sha256": "3750e5a3fe5af665e9472dd4287909a46bbcab34f8fe6a2e47a56bfd1727534c",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session2_attempt_bed05c5b1e904f35a57c6cb0d34f991f/start.json",
+   "published_sha256": "f4f948e3052353778a33fb5aa665d8ca2279415891fbecc6fd4a040fd14200e4",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session2_attempt_bed05c5b1e904f35a57c6cb0d34f991f/start.json",
+   "source_sha256": "f4f948e3052353778a33fb5aa665d8ca2279415891fbecc6fd4a040fd14200e4",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session3.json",
+   "published_sha256": "0cb9becc04afbea41078f700c827a62c5c5150b2e2d3b51cddadab71e3abc92b",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session3.json",
+   "source_sha256": "3936a7371ac506099da48f518d08ffe1e3c7fb9302e8e078f7d0ce965bd16316",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session3_attempt_fa16d36880ae43bf9fd1128fa185d4d8/start.json",
+   "published_sha256": "2aebf7ffe1ef5b9c294f742dc5ce28dabef4e4305039526105fa6fcae0e593d4",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session3_attempt_fa16d36880ae43bf9fd1128fa185d4d8/start.json",
+   "source_sha256": "2aebf7ffe1ef5b9c294f742dc5ce28dabef4e4305039526105fa6fcae0e593d4",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session4.json",
+   "published_sha256": "9204d2a571142f05f761b5041ad8765165d9de27fd316c3a80f9c5e47e8358d7",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session4.json",
+   "source_sha256": "26d21467762077a96049257f326e0fd0ab6d8daf1395eb8a5890e96f753a0a6a",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session4_attempt_bd5c4e267b1b47248d56de48bdbda3e1/start.json",
+   "published_sha256": "5eb1ccbb0abbbc944001aed9aecdd356981565c506900399f6ef8abeaca4d7c7",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session4_attempt_bd5c4e267b1b47248d56de48bdbda3e1/start.json",
+   "source_sha256": "5eb1ccbb0abbbc944001aed9aecdd356981565c506900399f6ef8abeaca4d7c7",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session5.json",
+   "published_sha256": "efcf788d9a06447c702a38662c9f9f4aee7fe781a6727417f948623ac00a51fa",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session5.json",
+   "source_sha256": "8847dcd214f722947e99e705268a2c1f09aa85f58194ddbd6ac7e9e5a9162ae3",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_bridge_session5_attempt_76b6bd6ad39a4914b23f6b4179eed65e/start.json",
+   "published_sha256": "d191d846583e5b5dc2be939a499bcc2a1cb7f57405fa6e897276ad1cf683aa6a",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_bridge_session5_attempt_76b6bd6ad39a4914b23f6b4179eed65e/start.json",
+   "source_sha256": "d191d846583e5b5dc2be939a499bcc2a1cb7f57405fa6e897276ad1cf683aa6a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session1.json",
+   "published_sha256": "0141af3baf485b358467b2cd846524e88c2e82a919321d406709f1beedd7004e",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session1.json",
+   "source_sha256": "ddb06fd618cffc37227c7fa30d239f62fece8ddd61493b9f97aefa918f267c21",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session1_attempt_96a20dea1df341a9b43bb24d1ee37c43/start.json",
+   "published_sha256": "e277cf2d4f6a7ba0038231028a7674334e736efa69f371a85d416218acb7c800",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session1_attempt_96a20dea1df341a9b43bb24d1ee37c43/start.json",
+   "source_sha256": "e277cf2d4f6a7ba0038231028a7674334e736efa69f371a85d416218acb7c800",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session2.json",
+   "published_sha256": "d862d3c22e698ecc0db84495d967abfe10b9fcab23fd3bd6a616c41154ca4af6",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session2.json",
+   "source_sha256": "4ca0a17906b35f8168b45d39f27c3c21c49179d6e91819438727e8b9d2fa182c",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session2_attempt_c3287b7b0f6541259e3832b363b062e5/start.json",
+   "published_sha256": "2c69d7dda08ef4ee9682123d2e8f12adb0940f2c7025f811eb11d15a9ed41ac9",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session2_attempt_c3287b7b0f6541259e3832b363b062e5/start.json",
+   "source_sha256": "2c69d7dda08ef4ee9682123d2e8f12adb0940f2c7025f811eb11d15a9ed41ac9",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session3.json",
+   "published_sha256": "4acad64de438bf7fe56b609ecc27165c7607ffc8786416d5d4d624c15b651329",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session3.json",
+   "source_sha256": "64cf93a6b28e34d47b705a80180e08590a48a7c7b35752294f9ad4d6baefaff2",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session3_attempt_9aaaebc2c5044053a6574cdf18dd56c7/start.json",
+   "published_sha256": "3c42130eeedff7d0c23cb6453e50aa7d92c673fea44ad13589d330e220789a2b",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session3_attempt_9aaaebc2c5044053a6574cdf18dd56c7/start.json",
+   "source_sha256": "3c42130eeedff7d0c23cb6453e50aa7d92c673fea44ad13589d330e220789a2b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session4.json",
+   "published_sha256": "867b9ba9a59c4a794b8f6760b55eefae293d1740a717f9cf72070f2b2079ff40",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session4.json",
+   "source_sha256": "524426135fe3f90906e3f4d245ae41a7f135074199694cbfdf53fffde02c6e45",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session4_attempt_64e7beace0854301b8417113038dc2bf/start.json",
+   "published_sha256": "4e578467b271dab6bb0307dd2e33d7c758ece1b47d1fad33a4a33ad9dae87183",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session4_attempt_64e7beace0854301b8417113038dc2bf/start.json",
+   "source_sha256": "4e578467b271dab6bb0307dd2e33d7c758ece1b47d1fad33a4a33ad9dae87183",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session5.json",
+   "published_sha256": "5f9ac94007186b57bbd95b00c42548008dc311016f7bd66a1ea30c1f534bb7d1",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session5.json",
+   "source_sha256": "ebcf5ea4658f8b9f60b2cd454f1a79071ea1c293d3a2270b6a72c6e39dd7ce1e",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf1000_cuda_strategy_session5_attempt_91b2d212b89c4796aa017b7206bd1695/start.json",
+   "published_sha256": "64a13004f2aee5715965282720f2d6c7f68e9ba4a2ca8eb0c113d83a369a1a1a",
+   "source_path": "experiment_leaf_timing_v3/leaf1000_cuda_strategy_session5_attempt_91b2d212b89c4796aa017b7206bd1695/start.json",
+   "source_sha256": "64a13004f2aee5715965282720f2d6c7f68e9ba4a2ca8eb0c113d83a369a1a1a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session1.json",
+   "published_sha256": "105399f900ed3c61448b0d0771f7224cbb4a652c71eddbef591d883b3bb4bb74",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session1.json",
+   "source_sha256": "71d10978437ffe428989ff0101b4b2e27e593f0f15b98a51e8c7b8ef30cae5d8",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session1_attempt_a23ef995c8984e1c8a4d05f1170fa437/start.json",
+   "published_sha256": "2e8ffe79855889704799290b022ba8f1e211ee37212f36d9ea2f1bd4ce6f3606",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session1_attempt_a23ef995c8984e1c8a4d05f1170fa437/start.json",
+   "source_sha256": "2e8ffe79855889704799290b022ba8f1e211ee37212f36d9ea2f1bd4ce6f3606",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session2.json",
+   "published_sha256": "a574790344fa9f385e706c507b3f31f4fefcd923f5825228eb7f1b9c1d5f5b05",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session2.json",
+   "source_sha256": "fb1d86a3551a2efd8d415308c124a197e7419a4850fee15b38ed744397f9f07a",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session2_attempt_ca06bffc7cb3424c85a555ee41cb6b87/start.json",
+   "published_sha256": "a546825d9da9420d2498ae7d784f580c463e3379f6a77c2f1def8235c2a42aa3",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session2_attempt_ca06bffc7cb3424c85a555ee41cb6b87/start.json",
+   "source_sha256": "a546825d9da9420d2498ae7d784f580c463e3379f6a77c2f1def8235c2a42aa3",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session3.json",
+   "published_sha256": "adf89b440ebe59c91fe275e5412557440eb6877754ec3564a2dad1dc4f651da9",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session3.json",
+   "source_sha256": "a6d32b8d10d65ed19b657bb6b3e61fed992635c0f9fb5f9573f680ace53c10ca",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session3_attempt_c2b17b387c7e4353b022cc074a15c7d2/start.json",
+   "published_sha256": "635650914178d05438e044a63ea86d9a9c445b49aa1ee482396b0f7d0f05b1e0",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session3_attempt_c2b17b387c7e4353b022cc074a15c7d2/start.json",
+   "source_sha256": "635650914178d05438e044a63ea86d9a9c445b49aa1ee482396b0f7d0f05b1e0",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session4.json",
+   "published_sha256": "6ea37fe6ef370c0e4105c498a14ec71e740b6763637bc0b0c94b19f8602ca0ec",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session4.json",
+   "source_sha256": "c07a1b458004ae1292ff17e89a351fe5b09290a44b7083fca8da44e6d7ce95c1",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session4_attempt_d84ecba9cfc54605adc675f07272cb4c/start.json",
+   "published_sha256": "bc2b34a7fa339a9e230aee2ea9228e5628fb8ba99ea75274a5238a1aefc38c43",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session4_attempt_d84ecba9cfc54605adc675f07272cb4c/start.json",
+   "source_sha256": "bc2b34a7fa339a9e230aee2ea9228e5628fb8ba99ea75274a5238a1aefc38c43",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session5.json",
+   "published_sha256": "fe88996de9f55e34389b103cbfda04b76ce2461da28b4c7a631c8c41764c298b",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session5.json",
+   "source_sha256": "bada3fc063c074987a0fa10e37246afc17bf24f632cd2cface5132ad477f0778",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/leaf500_cuda_strategy_session5_attempt_cf9e427f6b2a4937a0952a112a47c834/start.json",
+   "published_sha256": "750dfe7d50b1aed0a32417cb54aba261d46bcc41650157d444ea5ff87edf0150",
+   "source_path": "experiment_leaf_timing_v3/leaf500_cuda_strategy_session5_attempt_cf9e427f6b2a4937a0952a112a47c834/start.json",
+   "source_sha256": "750dfe7d50b1aed0a32417cb54aba261d46bcc41650157d444ea5ff87edf0150",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/manifest.json",
+   "published_sha256": "d241d50db584187cfcafd196ff9abad550d584fed4ed092fa711237cfaace5f2",
+   "source_path": "experiment_leaf_timing_v3/manifest.json",
+   "source_sha256": "3e5315af87d71c81c7f4eb209b974cf0ae499134d222752741c44f7994daa111",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_timing_v3/timing_summary.json",
+   "published_sha256": "317ee4d9e8273b887430438b6c27751c889082eec536e71272888e974dc96d64",
+   "source_path": "experiment_leaf_timing_v3/timing_summary.json",
+   "source_sha256": "317ee4d9e8273b887430438b6c27751c889082eec536e71272888e974dc96d64",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/gpu_quality_queue_started.json",
+   "published_sha256": "2c0e661a8d7c94f227ea83aca20bff5ea8d734cb53aa77c23fc17aefa8ecd9d3",
+   "source_path": "experiment_leaf_v1/gpu_quality_queue_started.json",
+   "source_sha256": "2c0e661a8d7c94f227ea83aca20bff5ea8d734cb53aa77c23fc17aefa8ecd9d3",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/gpu_quality_queue_status.json",
+   "published_sha256": "b397f9faaa1a0c6b5698bfcfa296fbce7ec004567120b46c0821d347ac7f1e96",
+   "source_path": "experiment_leaf_v1/gpu_quality_queue_status.json",
+   "source_sha256": "b397f9faaa1a0c6b5698bfcfa296fbce7ec004567120b46c0821d347ac7f1e96",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_all_verified.json",
+   "published_sha256": "20251219f24d75b91289dbd42110aa547dfceea4f49dbda48a44f58fd96943c8",
+   "source_path": "experiment_leaf_v1/leaf1000_all_verified.json",
+   "source_sha256": "20251219f24d75b91289dbd42110aa547dfceea4f49dbda48a44f58fd96943c8",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_cpu_smoke.json",
+   "published_sha256": "c87852b899e3ace8d17eab41d55c17dc530b16ef7547c9d61090d610691218e0",
+   "source_path": "experiment_leaf_v1/leaf1000_cpu_smoke.json",
+   "source_sha256": "c87852b899e3ace8d17eab41d55c17dc530b16ef7547c9d61090d610691218e0",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_cuda_smoke.json",
+   "published_sha256": "bb1f29f8c3d1c4556e83b49fb2fbef0c3aa5cd8b245a967dd7ef9f685620d3f3",
+   "source_path": "experiment_leaf_v1/leaf1000_cuda_smoke.json",
+   "source_sha256": "c0c5e277a4d05e2bc3436e88b6b82071317ceba1de79c092ac34aa299a1750c1",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_dynamic_quality.done.json",
+   "published_sha256": "a2b5736094220d27d97a11a1020f71f19942456eac25b0e20951a29d5846180d",
+   "source_path": "experiment_leaf_v1/leaf1000_dynamic_quality.done.json",
+   "source_sha256": "a5649261b379f9a79210a3dbd3979d571a6d17e72cac923433b10ebdeb3bf71c",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_early16_quality.done.json",
+   "published_sha256": "c17fcaaabd26dfc32c162f96b75e1057f9bd596c0c049b0a7a72be573b173e6f",
+   "source_path": "experiment_leaf_v1/leaf1000_early16_quality.done.json",
+   "source_sha256": "3a603024cdc2075da6d2b8122aec075a698520e95a9cb1ca9d58d5ad708e9ebd",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_early20_quality.done.json",
+   "published_sha256": "eff08780f0edd698437994725abb2538e6f7ba2aef4d5e90c6611effcc4c9552",
+   "source_path": "experiment_leaf_v1/leaf1000_early20_quality.done.json",
+   "source_sha256": "0a8dee2371ae8fd63b3c68eeb4c8b719894e11531d38ecab3d8504280f584011",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_early30_quality.done.json",
+   "published_sha256": "80d1b892cd8107c14042260ad61d0e49760ad7f8ca2a3ef75a5a162d3500511e",
+   "source_path": "experiment_leaf_v1/leaf1000_early30_quality.done.json",
+   "source_sha256": "258aee8be85fd9030b14b05d8235fcc1b844611541428827ede0670bcae69795",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_late20_quality.done.json",
+   "published_sha256": "443205b61ce8d3eb03464485d1f3228e13d582f1377da926f26042d5f2ce4626",
+   "source_path": "experiment_leaf_v1/leaf1000_late20_quality.done.json",
+   "source_sha256": "954e0ee5506195564034cfcf883b52817a0796bf8f71afc5f6a97201f9e28d6d",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_ref_quality.done.json",
+   "published_sha256": "9563d7a2c96f28011e3cfc172a53e345961a88db705132c9012b477f76dd440b",
+   "source_path": "experiment_leaf_v1/leaf1000_ref_quality.done.json",
+   "source_sha256": "9d9bd9a6ca9088fd5c646067f88db613b01db6b812e3ced0fc785eafb745f113",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_score_quality.done.json",
+   "published_sha256": "8f6841038338e27960520b32aa832f13d35c42b9f94a3912d2f0c3d70af58d35",
+   "source_path": "experiment_leaf_v1/leaf1000_score_quality.done.json",
+   "source_sha256": "0e5c1d307a79271bb7ece6e0fb5ac20961b5fdea0bd905a06de58c2009f8a17b",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf1000_score_threshold.json",
+   "published_sha256": "711a1f5828d7a664fb640237515eb668e9a7d31d0ca8ac2561a189d045b61983",
+   "source_path": "experiment_leaf_v1/leaf1000_score_threshold.json",
+   "source_sha256": "711a1f5828d7a664fb640237515eb668e9a7d31d0ca8ac2561a189d045b61983",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_all_verified.json",
+   "published_sha256": "3babae82c41d777c41cc508c2518fd03e8ae454ad91ea0f7b4806ea0c93b1dff",
+   "source_path": "experiment_leaf_v1/leaf500_all_verified.json",
+   "source_sha256": "3babae82c41d777c41cc508c2518fd03e8ae454ad91ea0f7b4806ea0c93b1dff",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_cuda_smoke.json",
+   "published_sha256": "e3908daf23ffc45c4d9335766682b0e57507a1ea0e7e608ac342c8c7bf9d9f5a",
+   "source_path": "experiment_leaf_v1/leaf500_cuda_smoke.json",
+   "source_sha256": "b30f8e235f4d03c998c34a2bf74e74f65ca7e3cc9aa50eb207947663f214e3cd",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_dynamic_quality.done.json",
+   "published_sha256": "397bd98ba4733d95318415022d7bf9b8b96b1f80c8e8c2706d802d9c6f671de8",
+   "source_path": "experiment_leaf_v1/leaf500_dynamic_quality.done.json",
+   "source_sha256": "da139f0a289b7cdc0313b78281f394b158a1285d2277861103f945b335af30fc",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_early16_quality.done.json",
+   "published_sha256": "0158c3755d40a9339d85a8d181f35d1a3692aa59d442077f8f0e685799262f3e",
+   "source_path": "experiment_leaf_v1/leaf500_early16_quality.done.json",
+   "source_sha256": "75efb8eb9f857b09b1e0fbd11fe5a6e6dfaaca98435fed553a4426daa28effe5",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_early20_quality.done.json",
+   "published_sha256": "2be34feab5e1953a4afe85943fdc9f01b52471eed485da61a2f863c6b006fada",
+   "source_path": "experiment_leaf_v1/leaf500_early20_quality.done.json",
+   "source_sha256": "ad68146d442a386bf591345db51325331e920b6527616a9566931711b63fba3f",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_early30_quality.done.json",
+   "published_sha256": "1af2324624cbc9c33ce73021385592828832ad6d6b040ae457bf619e1a6fbfd1",
+   "source_path": "experiment_leaf_v1/leaf500_early30_quality.done.json",
+   "source_sha256": "4aa08cc1f5ab6555fe024b124bc2c4be9c8f5945e29087d7dd6f0c1845e79d7b",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_late20_quality.done.json",
+   "published_sha256": "c002928b59c5d28b0a9a1ffc6955fbf3d0e75ab8fdf75e21dbdbac17cf5483a4",
+   "source_path": "experiment_leaf_v1/leaf500_late20_quality.done.json",
+   "source_sha256": "5ed71a7660f9d42d889661f57bfd6270c22ad8344eae294d411b726a049f32df",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_ref_quality.done.json",
+   "published_sha256": "1757e41c6663bc247af0c3a11d07d8432e342a9e1983de6fac45711199dc9581",
+   "source_path": "experiment_leaf_v1/leaf500_ref_quality.done.json",
+   "source_sha256": "95d84001d89949d30b55f3c7857e83fe130a55a49b8537523f00721f34780296",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_score_quality.done.json",
+   "published_sha256": "72df2f568b4b6db604edc173d01f5d847b081bb55e2ce56fe973c714c3d82c51",
+   "source_path": "experiment_leaf_v1/leaf500_score_quality.done.json",
+   "source_sha256": "e21e87367ef66d3fa8f4cda458fb8be4b51c23f9e1e44206dc377652447933a3",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/leaf500_score_threshold.json",
+   "published_sha256": "0a6ffda0a40d19473be1eb88c788108fc251a1a87fe90acd68755dffd3cd8533",
+   "source_path": "experiment_leaf_v1/leaf500_score_threshold.json",
+   "source_sha256": "0a6ffda0a40d19473be1eb88c788108fc251a1a87fe90acd68755dffd3cd8533",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_leaf_v1/manifest.json",
+   "published_sha256": "0ec074dd92d212fe6db9f69e095d9bc60a4b77f015beb7e7c04b5c6c28ae0f7a",
+   "source_path": "experiment_leaf_v1/manifest.json",
+   "source_sha256": "76332a14596382b338161260270f089b4d09d9abac9d387c41d0d6f2fc19f7b9",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/calibration_ref.done.json",
+   "published_sha256": "be3c3305d35c99a11bdcd67e31301930953babb7dac57cc6b4ff5d0a52e0459e",
+   "source_path": "experiment_yolo_coco_v4/calibration_ref.done.json",
+   "source_sha256": "be3c3305d35c99a11bdcd67e31301930953babb7dac57cc6b4ff5d0a52e0459e",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/calibration_ref.run.json",
+   "published_sha256": "49318f89180d1e9522d3120a21d7dc106c62435f2415fcea641185457c3b31fb",
+   "source_path": "experiment_yolo_coco_v4/calibration_ref.run.json",
+   "source_sha256": "49318f89180d1e9522d3120a21d7dc106c62435f2415fcea641185457c3b31fb",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_early.done.json",
+   "published_sha256": "96e831defc7affb8125d821c9d1f27dc14e1e81c59c47a976ff4f26adc97531d",
+   "source_path": "experiment_yolo_coco_v4/locked_early.done.json",
+   "source_sha256": "96e831defc7affb8125d821c9d1f27dc14e1e81c59c47a976ff4f26adc97531d",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_early.run.json",
+   "published_sha256": "87f4277cd97c225f0263c0c1f53c8e9ec949b925c34265388e79713f8f48874a",
+   "source_path": "experiment_yolo_coco_v4/locked_early.run.json",
+   "source_sha256": "87f4277cd97c225f0263c0c1f53c8e9ec949b925c34265388e79713f8f48874a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_evaluation.json",
+   "published_sha256": "d0ce8dfb3d90d35b4629d5640be0e7681f33d82fb66341842eafd58c55b13126",
+   "source_path": "experiment_yolo_coco_v4/locked_evaluation.json",
+   "source_sha256": "d0ce8dfb3d90d35b4629d5640be0e7681f33d82fb66341842eafd58c55b13126",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_late.done.json",
+   "published_sha256": "6dd9d6b4135ea99fed40d8d1584fff4395bbd88bd48ea074beb0a58e7668626b",
+   "source_path": "experiment_yolo_coco_v4/locked_late.done.json",
+   "source_sha256": "6dd9d6b4135ea99fed40d8d1584fff4395bbd88bd48ea074beb0a58e7668626b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_late.run.json",
+   "published_sha256": "1456ac28b82b9eeec72a7b4d100119c0acdaeb9b1916402aa2f44ce40c041ef4",
+   "source_path": "experiment_yolo_coco_v4/locked_late.run.json",
+   "source_sha256": "1456ac28b82b9eeec72a7b4d100119c0acdaeb9b1916402aa2f44ce40c041ef4",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_prefix_check.done.json",
+   "published_sha256": "daaa26e02459176d6952b3ad7ba46ce029472b35d8c8b0c72cb24cdf8bb4d387",
+   "source_path": "experiment_yolo_coco_v4/locked_prefix_check.done.json",
+   "source_sha256": "daaa26e02459176d6952b3ad7ba46ce029472b35d8c8b0c72cb24cdf8bb4d387",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_prefix_check.run.json",
+   "published_sha256": "4022f960aed564eb2d3c3341f42078b4ada3fe494ba0c94724e7e35e2afac3c7",
+   "source_path": "experiment_yolo_coco_v4/locked_prefix_check.run.json",
+   "source_sha256": "4022f960aed564eb2d3c3341f42078b4ada3fe494ba0c94724e7e35e2afac3c7",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_ref.done.json",
+   "published_sha256": "535fab49352feb626b5c8df5f43563b077397d2784ee6ec08a895dd1a160c2b2",
+   "source_path": "experiment_yolo_coco_v4/locked_ref.done.json",
+   "source_sha256": "535fab49352feb626b5c8df5f43563b077397d2784ee6ec08a895dd1a160c2b2",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_ref.run.json",
+   "published_sha256": "94743f81c5c5f35cbfa516570a816a8977b4b2111688b51c26e6948343f94691",
+   "source_path": "experiment_yolo_coco_v4/locked_ref.run.json",
+   "source_sha256": "94743f81c5c5f35cbfa516570a816a8977b4b2111688b51c26e6948343f94691",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_score.done.json",
+   "published_sha256": "bfb8f10a628da234707c12d504223f854a31cf8d49a0dd4113729e74fcc7cf61",
+   "source_path": "experiment_yolo_coco_v4/locked_score.done.json",
+   "source_sha256": "bfb8f10a628da234707c12d504223f854a31cf8d49a0dd4113729e74fcc7cf61",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/locked_score.run.json",
+   "published_sha256": "3e2faae4ca6d357ccaabfc637cfcf30dd92d6362116ec78208a12c702947b778",
+   "source_path": "experiment_yolo_coco_v4/locked_score.run.json",
+   "source_sha256": "3e2faae4ca6d357ccaabfc637cfcf30dd92d6362116ec78208a12c702947b778",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/manifest.json",
+   "published_sha256": "dee6397f9e6685ad960c7ba1b003981bb8ad7aa7caeb24d1fff506ed50c501ac",
+   "source_path": "experiment_yolo_coco_v4/manifest.json",
+   "source_sha256": "f1c605635c129842edd5e013f43592643f1c098326f461d6606ac6f4a96cc749",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/policy.json",
+   "published_sha256": "1cc354e54b99fbc0479dd0226d94b11bf1bbf0883dd7ac3e1c85ba83badd01d5",
+   "source_path": "experiment_yolo_coco_v4/policy.json",
+   "source_sha256": "1cc354e54b99fbc0479dd0226d94b11bf1bbf0883dd7ac3e1c85ba83badd01d5",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/smoke.json",
+   "published_sha256": "0017b7e872636c7dcbc25987950bed7133421479656053e89d2c8c888d67b268",
+   "source_path": "experiment_yolo_coco_v4/smoke.json",
+   "source_sha256": "0017b7e872636c7dcbc25987950bed7133421479656053e89d2c8c888d67b268",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_report.json",
+   "published_sha256": "04ee2d2a3a70cd6186ace8e9674c0779699f8d1d765cf969e3a840beb47f1259",
+   "source_path": "experiment_yolo_coco_v4/timing_report.json",
+   "source_sha256": "04ee2d2a3a70cd6186ace8e9674c0779699f8d1d765cf969e3a840beb47f1259",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session1.json",
+   "published_sha256": "0c657d34ab7d4fa183fd409984836178f43ef7bc820ff65989046f57a6d7c754",
+   "source_path": "experiment_yolo_coco_v4/timing_session1.json",
+   "source_sha256": "0c657d34ab7d4fa183fd409984836178f43ef7bc820ff65989046f57a6d7c754",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session1_attempt_a483072389d14fa08edecd63ebb542db/observations.json",
+   "published_sha256": "7b34c15ce7cee2f26015850ba6aaab87e71d432151c62d841c240ab4f2df6700",
+   "source_path": "experiment_yolo_coco_v4/timing_session1_attempt_a483072389d14fa08edecd63ebb542db/observations.json",
+   "source_sha256": "b2d101e6012f2ba6d2fe629dee3c72f87923282213bfa4f90ecc495e0681213b",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session1_attempt_a483072389d14fa08edecd63ebb542db/start.json",
+   "published_sha256": "98788da644277ef5e6870bd2db3bfc89f5e002fc748e2205bd6378fdae76f64a",
+   "source_path": "experiment_yolo_coco_v4/timing_session1_attempt_a483072389d14fa08edecd63ebb542db/start.json",
+   "source_sha256": "98788da644277ef5e6870bd2db3bfc89f5e002fc748e2205bd6378fdae76f64a",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session2.json",
+   "published_sha256": "8c6633e8d129137af14d88890332cb70f1c422c4d201de572c7e1f622644824b",
+   "source_path": "experiment_yolo_coco_v4/timing_session2.json",
+   "source_sha256": "8c6633e8d129137af14d88890332cb70f1c422c4d201de572c7e1f622644824b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session2_attempt_bc9a65fbd3974b85b02f48fb23f3ba7e/observations.json",
+   "published_sha256": "c9df10c91ecf78c1412715c6729929cbb25f4793e7b23fe6a6cb5cf152d893b7",
+   "source_path": "experiment_yolo_coco_v4/timing_session2_attempt_bc9a65fbd3974b85b02f48fb23f3ba7e/observations.json",
+   "source_sha256": "87c2664538d4d949a5a84f9174b053f940dc7e3888816742f38b9fe2f5d382f1",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session2_attempt_bc9a65fbd3974b85b02f48fb23f3ba7e/start.json",
+   "published_sha256": "759d77280d2c9048ff6cad5868f7f534a9fc0198e764523e5b9d83dbfa8c8eab",
+   "source_path": "experiment_yolo_coco_v4/timing_session2_attempt_bc9a65fbd3974b85b02f48fb23f3ba7e/start.json",
+   "source_sha256": "759d77280d2c9048ff6cad5868f7f534a9fc0198e764523e5b9d83dbfa8c8eab",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session3.json",
+   "published_sha256": "ad98835ce1e40be5da5a3df9287d4de93bffcacb44ece4a9b08799d41e6dd517",
+   "source_path": "experiment_yolo_coco_v4/timing_session3.json",
+   "source_sha256": "ad98835ce1e40be5da5a3df9287d4de93bffcacb44ece4a9b08799d41e6dd517",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session3_attempt_2e367c4b89eb4509ae96256af3cee92b/observations.json",
+   "published_sha256": "c13a085d332c24362e85ec00c7daa6554de97277590e47984d4b9b5a49dae514",
+   "source_path": "experiment_yolo_coco_v4/timing_session3_attempt_2e367c4b89eb4509ae96256af3cee92b/observations.json",
+   "source_sha256": "fc6d263098efd5e91836d3d3b0eb865594aa4ad9c436ddfb307d28a3e788ec63",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session3_attempt_2e367c4b89eb4509ae96256af3cee92b/start.json",
+   "published_sha256": "a36f9cac8239c39446260e6fac9ed458017a7f06934809b776d514656ae446ef",
+   "source_path": "experiment_yolo_coco_v4/timing_session3_attempt_2e367c4b89eb4509ae96256af3cee92b/start.json",
+   "source_sha256": "a36f9cac8239c39446260e6fac9ed458017a7f06934809b776d514656ae446ef",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session4.json",
+   "published_sha256": "bc18d28af8fb1c1df79f047cf22ea4d80c34969ef98a723178a3d3c9fdc2b47c",
+   "source_path": "experiment_yolo_coco_v4/timing_session4.json",
+   "source_sha256": "bc18d28af8fb1c1df79f047cf22ea4d80c34969ef98a723178a3d3c9fdc2b47c",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session4_attempt_fca2aa3257ea4998b76984296fb2cdb2/observations.json",
+   "published_sha256": "3e24b66bed4849caebbae823047c1fd7a55fb0674a9f15ebf17e4de4dd42e0df",
+   "source_path": "experiment_yolo_coco_v4/timing_session4_attempt_fca2aa3257ea4998b76984296fb2cdb2/observations.json",
+   "source_sha256": "90140750d2be5fd0ffb646b6a5b98b15293a4668fc6c3d9f77644838ce56202f",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session4_attempt_fca2aa3257ea4998b76984296fb2cdb2/start.json",
+   "published_sha256": "6c581a2648a4426edbbba8107a6669cd130e0520e947f35e7e0931410cc9b66d",
+   "source_path": "experiment_yolo_coco_v4/timing_session4_attempt_fca2aa3257ea4998b76984296fb2cdb2/start.json",
+   "source_sha256": "6c581a2648a4426edbbba8107a6669cd130e0520e947f35e7e0931410cc9b66d",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session5.json",
+   "published_sha256": "856880d4f470199fd6f0f65103b79c28f54a159d4c4e874d392c1a701fcf809b",
+   "source_path": "experiment_yolo_coco_v4/timing_session5.json",
+   "source_sha256": "856880d4f470199fd6f0f65103b79c28f54a159d4c4e874d392c1a701fcf809b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session5_attempt_91970a8f07074d5382b1d5bf085f1e27/observations.json",
+   "published_sha256": "a61eca287a32077f14e853b7cc6fa2fc16805c9bcacdca41608d57b4f8b11898",
+   "source_path": "experiment_yolo_coco_v4/timing_session5_attempt_91970a8f07074d5382b1d5bf085f1e27/observations.json",
+   "source_sha256": "84c46ac56895ae0bd822c38f4302c8f9ca77d5aaaab207a7897f1aa5bb04b003",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/experiment_yolo_coco_v4/timing_session5_attempt_91970a8f07074d5382b1d5bf085f1e27/start.json",
+   "published_sha256": "895280b02b5ff511a973b0b45606d481a13b1a54e985fb07a458de76e3e3b34e",
+   "source_path": "experiment_yolo_coco_v4/timing_session5_attempt_91970a8f07074d5382b1d5bf085f1e27/start.json",
+   "source_sha256": "895280b02b5ff511a973b0b45606d481a13b1a54e985fb07a458de76e3e3b34e",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/serial_queue_v4/coco_v1_locked_unscoreable_scan.json",
+   "published_sha256": "917a88ea68244a9e715c2dff625e53ecdb98b9a5a47ff4ca1859526b3ec7ac21",
+   "source_path": "serial_queue_v4/coco_v1_locked_unscoreable_scan.json",
+   "source_sha256": "917a88ea68244a9e715c2dff625e53ecdb98b9a5a47ff4ca1859526b3ec7ac21",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "cap_placement/serial_queue_v4/frozen_queue.json",
+   "published_sha256": "5f7fa893bd032e502b6bc7f1c9abfd91f03a81c3fe2a0b8e63f6aff473cc704b",
+   "source_path": "serial_queue_v4/frozen_queue.json",
+   "source_sha256": "1fcd3ce4a598421675c6c2ba575ee6d62353107231651dcb5e88c2535ad89591",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/serial_queue_v4/status.json",
+   "published_sha256": "33a74cdbb551d2ea2f1935ed04b2488e0b1ec907777c98589bf1656fa2a267ed",
+   "source_path": "serial_queue_v4/status.json",
+   "source_sha256": "ebd15ee028f8cf3f98e237cb4cb882317746304bf2b7d3bbb0d4f48f4e212735",
+   "transformation": "path normalisation"
+  },
+  {
+   "published_path": "cap_placement/serial_queue_v4/yolo11n_locked_unscoreable_scan.json",
+   "published_sha256": "03ebc2c828e1bb9ba545278b542939bb8f0c6fbad0ae6d06ed016fcde16e905b",
+   "source_path": "serial_queue_v4/yolo11n_locked_unscoreable_scan.json",
+   "source_sha256": "03ebc2c828e1bb9ba545278b542939bb8f0c6fbad0ae6d06ed016fcde16e905b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "environment.md",
+   "published_sha256": "3379a2b91c7939d6fa553fb3dccc99388f9b003c0ba0909c77c2fdfe2cf460f6",
+   "source_path": null,
+   "source_sha256": null,
+   "transformation": "generated"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "jrtip/baseline_pilot_v1/best.json",
+   "published_sha256": "b63a808d642ac06e805d71d0ae9943a980dc25937975c4f308ce752de3dd9457",
+   "source_path": "jrtip/baseline_pilot_v1/best.json",
+   "source_sha256": "b63a808d642ac06e805d71d0ae9943a980dc25937975c4f308ce752de3dd9457",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "jrtip/baseline_pilot_v1/dev_001000.json",
+   "published_sha256": "b31a5e2f0b3b87dea59adb2a8ebf556a8eab0815e5eae1cc422fd71fefbe8c8d",
+   "source_path": "jrtip/baseline_pilot_v1/dev_001000.json",
+   "source_sha256": "b31a5e2f0b3b87dea59adb2a8ebf556a8eab0815e5eae1cc422fd71fefbe8c8d",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "jrtip/baseline_pilot_v1/dev_001000_verification.json",
+   "published_sha256": "8253a560dee235656babcd5a4268d5d7cd59293436567b6179aa833cc6a1e83a",
+   "source_path": "jrtip/baseline_pilot_v1/dev_001000_verification.json",
+   "source_sha256": "8253a560dee235656babcd5a4268d5d7cd59293436567b6179aa833cc6a1e83a",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "jrtip/baseline_pilot_v1/latest.json",
+   "published_sha256": "9aae32b25edaca984b831e21a843f26d030509d950d463d27b3e809c5cb51fb4",
+   "source_path": "jrtip/baseline_pilot_v1/latest.json",
+   "source_sha256": "9aae32b25edaca984b831e21a843f26d030509d950d463d27b3e809c5cb51fb4",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "jrtip/baseline_pilot_v1/run_config.json",
+   "published_sha256": "b474ad3d660867f1ceabb0877f9bac270df9d98894d89c0f64b28531bb5775f6",
+   "source_path": "jrtip/baseline_pilot_v1/run_config.json",
+   "source_sha256": "b474ad3d660867f1ceabb0877f9bac270df9d98894d89c0f64b28531bb5775f6",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "metadata/audit_verification.json",
+   "published_sha256": "02740edcb1e1c640a4f29d727aa203945e03782ad357057165cba80855e5f0bd",
+   "source_path": "metadata/audit_verification.json",
+   "source_sha256": "02740edcb1e1c640a4f29d727aa203945e03782ad357057165cba80855e5f0bd",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "metadata/pilot_readiness.json",
+   "published_sha256": "eecfa38c111e8365ad0cb0c22c6ddf24af00a55523fc7cd1946b00c9d95fb466",
+   "source_path": "metadata/pilot_readiness.json",
+   "source_sha256": "eecfa38c111e8365ad0cb0c22c6ddf24af00a55523fc7cd1946b00c9d95fb466",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "published_path": "requirements.txt",
+   "published_sha256": "061232e236526428f5e0f580f4ceb72b360b238a8db4eb6866858cb2cdfd9933",
+   "source_path": null,
+   "source_sha256": null,
+   "transformation": "generated"
+  },
+  {
+   "published_path": "requirements_yolo.txt",
+   "published_sha256": "aab35e62f357e01ef19d71045fa60d2bfc69e3cd7a25798fd2b5ac189e073e0a",
+   "source_path": null,
+   "source_sha256": null,
+   "transformation": "generated"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "shared/inventory_provenance.json",
+   "published_sha256": "75e3bdf5a36fd3f9dcd2350eae562d8ded782ae49005ea0a6fead3e3e178d875",
+   "source_path": "shared/inventory_provenance.json",
+   "source_sha256": "75e3bdf5a36fd3f9dcd2350eae562d8ded782ae49005ea0a6fead3e3e178d875",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "shared/pilot_inventory.csv",
+   "published_sha256": "f926a8a4dad2d59074d5fc3390de95a9c44c4858d265d6b47268ccef08a1ff9d",
+   "source_path": "shared/pilot_inventory.csv",
+   "source_sha256": "f926a8a4dad2d59074d5fc3390de95a9c44c4858d265d6b47268ccef08a1ff9d",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "published_path": "src/budget_runtime.py",
+   "published_sha256": "b51b1bd3ac53f2129a5961b950a18ea79a7d545b55fe34711fcc9f24296c3857",
+   "source_path": "budget_runtime.py",
+   "source_sha256": "9bd8808eab05a467cc24cfd1dbd39ab30905e5bf66542bb77d85d6b399d0593f",
+   "transformation": "layout reference updated"
+  },
+  {
+   "published_path": "src/check_release_digests.py",
+   "published_sha256": "8c1d1dfc202644907c634757026400bd37328001ddd2eb6ac514c86827c0707c",
+   "source_path": null,
+   "source_sha256": null,
+   "transformation": "generated"
+  },
+  {
+   "published_path": "src/evaluate_budgets.py",
+   "published_sha256": "bbc0d1d5b0ab4f250a14495aba6e50ad8aaf58ebb0d0e824b86f80e42cd9ce99",
+   "source_path": "evaluate_budgets.py",
+   "source_sha256": "bbc0d1d5b0ab4f250a14495aba6e50ad8aaf58ebb0d0e824b86f80e42cd9ce99",
+   "transformation": "verbatim"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "src/jrtip_pilot.py",
+   "published_sha256": "b1be675e379c3d6748f4e2b21fa0abc8ccbfff8b2a1f6eeb5ba5e017d28bc740",
+   "source_path": "src/jrtip_pilot.py",
+   "source_sha256": "b1be675e379c3d6748f4e2b21fa0abc8ccbfff8b2a1f6eeb5ba5e017d28bc740",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "src/mva_model.py",
+   "published_sha256": "736715b9ad8e1c2ed8a75072378b3e9b9d8578f01ae0ac7cd62856e1ce2eb55e",
+   "source_path": "src/mva_model.py",
+   "source_sha256": "736715b9ad8e1c2ed8a75072378b3e9b9d8578f01ae0ac7cd62856e1ce2eb55e",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "src/mva_pilot.py",
+   "published_sha256": "3f4cf375722ddc1126b5c6ada1f50cffb81bac820a15628d3c24c54a0d9fb89e",
+   "source_path": "src/mva_pilot.py",
+   "source_sha256": "3f4cf375722ddc1126b5c6ada1f50cffb81bac820a15628d3c24c54a0d9fb89e",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "published_path": "src/prepare_coco.py",
+   "published_sha256": "e230fa02978e79a6b5c79d1dde1028913030588f2de3792063e7d9433c9a0465",
+   "source_path": "prepare_coco.py",
+   "source_sha256": "e230fa02978e79a6b5c79d1dde1028913030588f2de3792063e7d9433c9a0465",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/prepare_pilot_inventory.py",
+   "published_sha256": "27b79b285e4d21037fcab8476f7fa9caca7777bedcaa3587efef731dcbc27272",
+   "source_path": "src/prepare_pilot_inventory.py",
+   "source_sha256": "27b79b285e4d21037fcab8476f7fa9caca7777bedcaa3587efef731dcbc27272",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/resource_guard.py",
+   "published_sha256": "ca3b58a4d3cc27e4b83a7a98aa159cfa6b3421ed2bd62ad977f73fe8390cb652",
+   "source_path": "resource_guard.py",
+   "source_sha256": "ca3b58a4d3cc27e4b83a7a98aa159cfa6b3421ed2bd62ad977f73fe8390cb652",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/run_coco_budgets.py",
+   "published_sha256": "56b1f296cb060b170a3bf921c3ac2f88315cf7d43b3c84ebe8a962164eb3b8e2",
+   "source_path": "run_coco_budgets.py",
+   "source_sha256": "1637833605358e793254561d58e7bb0d1ed31c73364b918aeca147c44eb4214c",
+   "transformation": "layout reference updated"
+  },
+  {
+   "published_path": "src/run_computing_queue_v4.py",
+   "published_sha256": "250d9a4c0560905853968b51cf0909331600a5f22afc6764f3aad56ba269a7a1",
+   "source_path": "run_computing_queue_v4.py",
+   "source_sha256": "250d9a4c0560905853968b51cf0909331600a5f22afc6764f3aad56ba269a7a1",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/run_leaf_budgets.py",
+   "published_sha256": "8dfeb76f4bbfac62c45fe13c86092be07fa542a692d0375f660ee86e6618b66d",
+   "source_path": "run_leaf_budgets.py",
+   "source_sha256": "8dfeb76f4bbfac62c45fe13c86092be07fa542a692d0375f660ee86e6618b66d",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/run_leaf_quality_queue.py",
+   "published_sha256": "57780b493ddca7fd3560716dae9951306fc5fb50b9c3bf51b061d666f3588056",
+   "source_path": "run_leaf_quality_queue.py",
+   "source_sha256": "57780b493ddca7fd3560716dae9951306fc5fb50b9c3bf51b061d666f3588056",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/run_leaf_timing_v3.py",
+   "published_sha256": "52046fda611b8b5d9dc21e01bbba39bd5ae7b033d3553a8ba2bad2e099e3380b",
+   "source_path": "run_leaf_timing_v3.py",
+   "source_sha256": "52046fda611b8b5d9dc21e01bbba39bd5ae7b033d3553a8ba2bad2e099e3380b",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/run_yolo_coco.py",
+   "published_sha256": "c314d351c70b26b3894347ac8f86bbc71413d8c15cbc984c57e21845bea7f5dd",
+   "source_path": "run_yolo_coco.py",
+   "source_sha256": "4b6c717460047ad237325c6ed9c141d4be8d777069bb240d5559dd2f8e38bc2a",
+   "transformation": "layout reference updated"
+  },
+  {
+   "published_path": "src/runtime_coco.py",
+   "published_sha256": "d2ea9febd4c69a07109cf552eb54e9d95b424f2b14c80ed5da2b9da27abccfde",
+   "source_path": "runtime_coco.py",
+   "source_sha256": "d2ea9febd4c69a07109cf552eb54e9d95b424f2b14c80ed5da2b9da27abccfde",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/verify_leaf_results.py",
+   "published_sha256": "cf1099b894e1dbdf8e852b798684b66676b6f7a3c92bf7fa41cc52b7abf9a12c",
+   "source_path": "verify_leaf_results.py",
+   "source_sha256": "cf1099b894e1dbdf8e852b798684b66676b6f7a3c92bf7fa41cc52b7abf9a12c",
+   "transformation": "verbatim"
+  },
+  {
+   "published_path": "src/verify_timing_sessions.py",
+   "published_sha256": "9e58b722a195a6c3258465b7a9d3cd7013f524ac7e26e8dc2c10dfa138b11b4c",
+   "source_path": "verify_timing_sessions.py",
+   "source_sha256": "fc8825575236f749e3d863c2127796fcdd18171ee3431163743d2937ee88801b",
+   "transformation": "layout reference updated"
+  },
+  {
+   "published_path": "src/yolo_runtime.py",
+   "published_sha256": "3a23e49bc0fd0fc73a156599fa26346efbf868e2aba7a85e316074a1ebf721d5",
+   "source_path": "yolo_runtime.py",
+   "source_sha256": "3a23e49bc0fd0fc73a156599fa26346efbf868e2aba7a85e316074a1ebf721d5",
+   "transformation": "verbatim"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "tests/test_jrtip.py",
+   "published_sha256": "a6e6aead91ba04135f2183c8d3e019608d9758fa23e663456fffae3b8fc76dd9",
+   "source_path": "tests/test_jrtip.py",
+   "source_sha256": "a6e6aead91ba04135f2183c8d3e019608d9758fa23e663456fffae3b8fc76dd9",
+   "transformation": "carried over from the prior release"
+  },
+  {
+   "origin_commit": "b0251f120f4321069fa4d458277ccbdfe903249e",
+   "origin_repository": "TTFriday/phenoleaf-latency-budgeting",
+   "published_path": "tests/test_jrtip_gpu_policy.py",
+   "published_sha256": "466faeed86ccda1c288475e10a2e98bd5076aea9eed0eb11cfe7355f8d934286",
+   "source_path": "tests/test_jrtip_gpu_policy.py",
+   "source_sha256": "466faeed86ccda1c288475e10a2e98bd5076aea9eed0eb11cfe7355f8d934286",
+   "transformation": "carried over from the prior release"
+  }
+ ],
+ "notes": [
+  "Original projects were read only.",
+  "Published hashes describe the portable copies, not the originals.",
+  "Machine snapshots, embedded source-code dumps and local absolute paths were removed.",
+  "Path normalisation changes file hashes but not scientific table values.",
+  "Raw per-frame prediction streams and the COCO validation images are not redistributed.",
+  "source_path is workspace-relative: run artefacts are named from their archived study directory, programs from their project directory, and carried-over files from the prior release named by origin_repository."
+ ],
+ "package": "cap-placement-segmentation-services",
+ "source_workspace_paths_are_relative": true
+}

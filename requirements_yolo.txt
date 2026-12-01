@@ -1,0 +1,12 @@
+# Direct dependencies of the isolated YOLO11n-seg environment.
+# The complete recorded freeze is in
+# cap_placement/experiment_yolo_coco_v4/manifest.json (versions.packages).
+ultralytics==8.3.228
+opencv-python==4.10.0.84
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+numpy==2.2.6
+scipy==1.15.3
+Pillow==9.4.0
+pycocotools==2.0.11
+matplotlib==3.9.4
