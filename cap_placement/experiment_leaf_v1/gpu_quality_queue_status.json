@@ -1,0 +1,27 @@
+{
+  "updated": "2026-11-26T17:31:45.342124+00:00",
+  "pid": 131200,
+  "stage": "complete",
+  "completed": [
+    "leaf1000_smoke_ref",
+    "leaf1000_quality_ref",
+    "leaf1000_quality_early20",
+    "leaf1000_quality_late20",
+    "leaf1000_calibrate_ref",
+    "leaf1000_quality_score",
+    "leaf1000_quality_early30",
+    "leaf1000_quality_early16",
+    "leaf1000_quality_dynamic",
+    "leaf500_smoke_ref",
+    "leaf500_quality_ref",
+    "leaf500_quality_early20",
+    "leaf500_quality_late20",
+    "leaf500_calibrate_ref",
+    "leaf500_quality_score",
+    "leaf500_quality_early30",
+    "leaf500_quality_early16",
+    "leaf500_quality_dynamic"
+  ],
+  "total": 18,
+  "next": "independent quality verification"
+}

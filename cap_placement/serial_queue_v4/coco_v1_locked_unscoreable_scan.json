@@ -1,0 +1,42 @@
+{
+ "generated_utc": "2026-11-28T11:34:46.238981+00:00",
+ "identifier_space": {
+  "deliveries_above_id_80": 26249,
+  "evaluated_categories": 80,
+  "max_category": 90
+ },
+ "image_ids_match_manifest_order": true,
+ "inputs": {
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "annotation_sha256_verified_against_manifest": true,
+  "locked_ref_sha256": "e11b3a0f5eadd2bdebed67e1e6bb76ee5e25f46e6bb964e433edcd3d3c37d247"
+ },
+ "mean_candidates": 83.3015,
+ "mean_delivered": 83.3015,
+ "mean_masked": 83.3015,
+ "model_mode": "torchvision",
+ "rows": 4000,
+ "tool": "build_check/scan_locked_unscoreable.py --model torchvision",
+ "unscoreable": {
+  "box_width_max": 16.2869873046875,
+  "by_category": {
+   "12": 6,
+   "26": 8,
+   "29": 8,
+   "30": 8,
+   "45": 7,
+   "66": 6,
+   "68": 4,
+   "69": 7,
+   "71": 9,
+   "83": 5
+  },
+  "categories": 10,
+  "images": 9,
+  "instances": 68,
+  "max_rank": 100,
+  "min_rank": 82,
+  "score_max": 0.00750332698225975,
+  "score_min": 0.0014430767623707652
+ }
+}

@@ -1,0 +1,3300 @@
+{
+  "identity": {
+    "manifest_sha256": "3e5315af87d71c81c7f4eb209b974cf0ae499134d222752741c44f7994daa111",
+    "capacity_sha256": "4db42643abb62cc23b2ad563e50d17aca188e185d87ee6e6923a46489d9a3cc0",
+    "model": "leaf1000",
+    "device": "cuda",
+    "family": "strategy",
+    "slot": 4,
+    "policy_threshold_sha256": "711a1f5828d7a664fb640237515eb668e9a7d31d0ca8ac2561a189d045b61983"
+  },
+  "attempt": "leaf1000_cuda_strategy_session4_attempt_64e7beace0854301b8417113038dc2bf",
+  "frames": 256,
+  "ids": [
+    "3871",
+    "508",
+    "11431",
+    "8811",
+    "12112",
+    "1069",
+    "15803",
+    "12800",
+    "13853",
+    "7451",
+    "6743",
+    "3678",
+    "14482",
+    "2317",
+    "8197",
+    "8846",
+    "7071",
+    "1594",
+    "6790",
+    "12740",
+    "6919",
+    "4384",
+    "7116",
+    "12770",
+    "11024",
+    "3925",
+    "7086",
+    "4110",
+    "16666",
+    "6719",
+    "1256",
+    "8831",
+    "11285",
+    "11441",
+    "11715",
+    "8703",
+    "1130",
+    "4532",
+    "9917",
+    "13436",
+    "8939",
+    "11522",
+    "9886",
+    "11451",
+    "11510",
+    "7816",
+    "1215",
+    "7437",
+    "7133",
+    "3615",
+    "2295",
+    "1195",
+    "4378",
+    "7467",
+    "13421",
+    "1618",
+    "4652",
+    "7481",
+    "12785",
+    "10659",
+    "15087",
+    "15468",
+    "185",
+    "16597",
+    "4139",
+    "11280",
+    "7697",
+    "8022",
+    "478",
+    "8312",
+    "7183",
+    "4154",
+    "11499",
+    "1114",
+    "7057",
+    "15727",
+    "8272",
+    "13830",
+    "16701",
+    "4642",
+    "4395",
+    "1691",
+    "6937",
+    "12152",
+    "1099",
+    "15765",
+    "8273",
+    "7943",
+    "4539",
+    "14506",
+    "8292",
+    "7386",
+    "11040",
+    "15415",
+    "9949",
+    "16631",
+    "11355",
+    "11080",
+    "11410",
+    "15094",
+    "8798",
+    "14435",
+    "11349",
+    "8842",
+    "2306",
+    "13426",
+    "14459",
+    "208",
+    "3944",
+    "15283",
+    "8001",
+    "8843",
+    "11048",
+    "11275",
+    "196",
+    "498",
+    "3641",
+    "11092",
+    "8723",
+    "8234",
+    "2300",
+    "11068",
+    "7101",
+    "8946",
+    "7366",
+    "4647",
+    "8806",
+    "15495",
+    "11516",
+    "13972",
+    "8885",
+    "471",
+    "13901",
+    "4125",
+    "10678",
+    "10641",
+    "7750",
+    "11681",
+    "7510",
+    "8867",
+    "8854",
+    "3602",
+    "13924",
+    "8351",
+    "1642",
+    "13431",
+    "15441",
+    "190",
+    "8821",
+    "8850",
+    "8037",
+    "4657",
+    "11432",
+    "4400",
+    "15746",
+    "15073",
+    "7117",
+    "11504",
+    "13996",
+    "11417",
+    "11749",
+    "1236",
+    "7982",
+    "15269",
+    "3659",
+    "1277",
+    "8927",
+    "485",
+    "11404",
+    "8084",
+    "6955",
+    "7166",
+    "4561",
+    "7150",
+    "7466",
+    "12172",
+    "14412",
+    "11086",
+    "8331",
+    "13900",
+    "13416",
+    "11361",
+    "11290",
+    "3889",
+    "4366",
+    "15262",
+    "3627",
+    "8859",
+    "6696",
+    "15276",
+    "11424",
+    "6766",
+    "7407",
+    "13876",
+    "8933",
+    "7422",
+    "8795",
+    "7408",
+    "4372",
+    "11032",
+    "12132",
+    "4385",
+    "493",
+    "6901",
+    "10697",
+    "3697",
+    "8068",
+    "8215",
+    "494",
+    "4390",
+    "8645",
+    "503",
+    "7346",
+    "1666",
+    "8684",
+    "4553",
+    "7766",
+    "3640",
+    "8253",
+    "8858",
+    "3716",
+    "8802",
+    "15067",
+    "8664",
+    "11436",
+    "7671",
+    "7496",
+    "11367",
+    "11074",
+    "12192",
+    "1084",
+    "13948",
+    "7525",
+    "7723",
+    "8021",
+    "8053",
+    "15784",
+    "11784",
+    "7783",
+    "7962",
+    "11446",
+    "8876",
+    "7749",
+    "4096",
+    "3590",
+    "15080",
+    "202",
+    "2311",
+    "8810",
+    "4546",
+    "9855",
+    "3907",
+    "12755",
+    "10716",
+    "6973",
+    "7799"
+  ],
+  "order": [
+    "score",
+    "early16",
+    "dynamic",
+    "ref",
+    "early20",
+    "late20"
+  ],
+  "weight_sha256": "7c45e7eefb06aadb111b9b3262b49bc9019e48f665b78a2e3f1a8ee2d4c405dd",
+  "raw_sha256": {
+    "score": "15f0e3e9969543be00eb98ae128168ee413e31631427abbe19f013075b9e9e10",
+    "early16": "aae1ad9ee66a07aad66397f85c31db73a320a9a53670da5287e948abb579c9ae",
+    "dynamic": "9e87cada5dadf5551c0e6c64942c2409866c917d2a511dee12f4f699a161af75",
+    "ref": "65bc7f963a612570ca1ef69bc238ae0620436771d1a35d72c89974a2226b6fbc",
+    "early20": "965f352d1af05167877edacf060fb1b179a27e5c577328f7e9021271934e23c1",
+    "late20": "1d68f6846460281ecda47e63f420a546fcf2f9aa8aaa50dd6cc106eb8de41cdf"
+  },
+  "configurations": {
+    "score": {
+      "requests": 256,
+      "mean_ms": 117.6221132811861,
+      "p95_ms": 185.15224999987367,
+      "mean_candidates": 90.16015625,
+      "mean_masked": 18.10546875,
+      "mean_delivered": 18.10546875,
+      "binding_fraction": 0.0,
+      "stage_mean_ms": {
+        "decode_ms": 5.69930078120251,
+        "resize_transfer_ms": 3.8830261718949544,
+        "forward_ms": 89.22953203123996,
+        "restore_ms": 11.002776562506256,
+        "encode_serialize_ms": 7.807477734342427
+      }
+    },
+    "early16": {
+      "requests": 256,
+      "mean_ms": 111.13681289062782,
+      "p95_ms": 128.20184999941375,
+      "mean_candidates": 90.16015625,
+      "mean_masked": 16.0,
+      "mean_delivered": 16.0,
+      "binding_fraction": 1.0,
+      "stage_mean_ms": {
+        "decode_ms": 5.619455859353195,
+        "resize_transfer_ms": 3.8840968750193383,
+        "forward_ms": 85.23510703125226,
+        "restore_ms": 9.413638281234427,
+        "encode_serialize_ms": 6.984514843768608
+      }
+    },
+    "dynamic": {
+      "requests": 256,
+      "mean_ms": 124.67373710936513,
+      "p95_ms": 158.84157499999674,
+      "mean_candidates": 90.16015625,
+      "mean_masked": 19.9140625,
+      "mean_delivered": 19.9140625,
+      "binding_fraction": 1.0,
+      "stage_mean_ms": {
+        "decode_ms": 5.4706664062749155,
+        "resize_transfer_ms": 3.8784445312494142,
+        "forward_ms": 94.97892656250428,
+        "restore_ms": 11.749826953138864,
+        "encode_serialize_ms": 8.595872656197656
+      }
+    },
+    "ref": {
+      "requests": 256,
+      "mean_ms": 408.92242070316695,
+      "p95_ms": 488.1061999999474,
+      "mean_candidates": 90.16015625,
+      "mean_masked": 90.16015625,
+      "mean_delivered": 90.16015625,
+      "binding_fraction": 0.0,
+      "stage_mean_ms": {
+        "decode_ms": 6.466038281264019,
+        "resize_transfer_ms": 6.301712500022205,
+        "forward_ms": 292.6245656250117,
+        "restore_ms": 61.44994609370613,
+        "encode_serialize_ms": 42.08015820316291
+      }
+    },
+    "early20": {
+      "requests": 256,
+      "mean_ms": 124.5467167968961,
+      "p95_ms": 140.83349999964412,
+      "mean_candidates": 90.16015625,
+      "mean_masked": 20.0,
+      "mean_delivered": 20.0,
+      "binding_fraction": 1.0,
+      "stage_mean_ms": {
+        "decode_ms": 5.358475000015517,
+        "resize_transfer_ms": 3.806544921872046,
+        "forward_ms": 95.41483554688313,
+        "restore_ms": 11.59502695314174,
+        "encode_serialize_ms": 8.371834374983678
+      }
+    },
+    "late20": {
+      "requests": 256,
+      "mean_ms": 370.40857695308915,
+      "p95_ms": 434.28547500002423,
+      "mean_candidates": 90.16015625,
+      "mean_masked": 90.16015625,
+      "mean_delivered": 20.0,
+      "binding_fraction": 1.0,
+      "stage_mean_ms": {
+        "decode_ms": 6.453512890594482,
+        "resize_transfer_ms": 5.696130078106876,
+        "forward_ms": 288.6189441406764,
+        "restore_ms": 60.66180585935044,
+        "encode_serialize_ms": 8.97818398436101
+      }
+    }
+  },
+  "probe_ms": {
+    "start": 0.12880000008408388,
+    "before_score": 0.12191250004889298,
+    "after_score": 0.13557500005845213,
+    "before_early16": 0.293575000000601,
+    "after_early16": 0.14557499991951772,
+    "before_dynamic": 0.31445000001895096,
+    "after_dynamic": 0.13677499998721032,
+    "before_ref": 0.3837875000272106,
+    "after_ref": 0.21287499998834392,
+    "before_early20": 0.5451249999168795,
+    "after_early20": 0.14311249992715602,
+    "before_late20": 0.31233749996317783,
+    "after_late20": 0.2065749999928812,
+    "end": 0.43753750003361347
+  },
+  "probe_ratios": {
+    "start": 1.0,
+    "before_score": 0.9465256208797006,
+    "after_score": 1.0526009314436753,
+    "before_early16": 2.279309004727856,
+    "after_early16": 1.1302406818671018,
+    "before_dynamic": 2.441381986130979,
+    "after_dynamic": 1.0619177010708087,
+    "before_ref": 2.979716613172861,
+    "after_ref": 1.6527562100106659,
+    "before_early20": 4.232336953113418,
+    "after_early20": 1.1111218931190108,
+    "before_late20": 2.424980588193137,
+    "after_late20": 1.603843166599564,
+    "end": 3.397030277546413
+  },
+  "interference_flag": true,
+  "desktop_contexts": {
+    "start": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "before_score": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "after_score": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "before_early16": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "after_early16": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "before_dynamic": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "after_dynamic": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "before_ref": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "after_ref": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "before_early20": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "after_early20": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "before_late20": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    },
+    "after_late20": {
+      "contexts": [
+        {
+          "pid": 1260,
+          "reported": "[Insufficient Permissions]",
+          "name": "dwm.exe",
+          "created": "/Date(1795834466023)/",
+          "executable": null
+        },
+        {
+          "pid": 5932,
+          "reported": "explorer.exe",
+          "name": "explorer.exe",
+          "created": "/Date(1795834551432)/",
+          "executable": "Explorer.EXE"
+        },
+        {
+          "pid": 15020,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834555605)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 15376,
+          "reported": "SearchApp.exe",
+          "name": "searchapp.exe",
+          "created": "/Date(1795834556568)/",
+          "executable": "SearchApp.exe"
+        },
+        {
+          "pid": 16372,
+          "reported": "msedgewebview2.exe",
+          "name": "msedgewebview2.exe",
+          "created": "/Date(1795834557591)/",
+          "executable": "msedgewebview2.exe"
+        },
+        {
+          "pid": 16792,
+          "reported": "LockApp.exe",
+          "name": "lockapp.exe",
+          "created": "/Date(1795834557785)/",
+          "executable": "LockApp.exe"
+        },
+        {
+          "pid": 8416,
+          "reported": "FCBrowser.exe",
+          "name": "fcbrowser.exe",
+          "created": "/Date(1795834561497)/",
+          "executable": "FCBrowser.exe"
+        },
+        {
+          "pid": 20300,
+          "reported": "TextInputHost.exe",
+          "name": "textinputhost.exe",
+          "created": "/Date(1795834565598)/",
+          "executable": "TextInputHost.exe"
+        },
+        {
+          "pid": 20568,
+          "reported": "AweSun.exe",
+          "name": "awesun.exe",
+          "created": "/Date(1795834569907)/",
+          "executable": "AweSun.exe"
+        },
+        {
+          "pid": 25016,
+          "reported": "Doubao.exe",
+          "name": "doubao.exe",
+          "created": "/Date(1795834583019)/",
+          "executable": "Doubao.exe"
+        },
+        {
+          "pid": 24864,
+          "reported": "cxstudy.exe",
+          "name": "cxstudy.exe",
+          "created": "/Date(1795834584266)/",
+          "executable": "cxstudy.exe"
+        },
+        {
+          "pid": 26752,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834584615)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 28988,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834586306)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 30204,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834586888)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 30904,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834587891)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 32068,
+          "reported": "qianwen.exe",
+          "name": "qianwen.exe",
+          "created": "/Date(1795834589993)/",
+          "executable": "qianwen.exe"
+        },
+        {
+          "pid": 32124,
+          "reported": "qianwen_campus.exe",
+          "name": "qianwen_campus.exe",
+          "created": "/Date(1795834591579)/",
+          "executable": "qianwen_campus.exe"
+        },
+        {
+          "pid": 33028,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834836608)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 10552,
+          "reported": "360se.exe",
+          "name": "360se.exe",
+          "created": "/Date(1795834840224)/",
+          "executable": "360se.exe"
+        },
+        {
+          "pid": 13864,
+          "reported": "WeChatAppEx.exe",
+          "name": "wechatappex.exe",
+          "created": "/Date(1795834843393)/",
+          "executable": "WeChatAppEx.exe"
+        },
+        {
+          "pid": 16844,
+          "reported": "promecefpluginhost.exe",
+          "name": "promecefpluginhost.exe",
+          "created": "/Date(1795835470237)/",
+          "executable": "promecefpluginhost.exe"
+        },
+        {
+          "pid": 12440,
+          "reported": "ShellExperienceHost.exe",
+          "name": "shellexperiencehost.exe",
+          "created": "/Date(1795835647533)/",
+          "executable": "ShellExperienceHost.exe"
+        },
+        {
+          "pid": 13876,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836345426)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 17780,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836347898)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 10388,
+          "reported": "msedge.exe",
+          "name": "msedge.exe",
+          "created": "/Date(1795836775999)/",
+          "executable": "msedge.exe"
+        },
+        {
+          "pid": 38488,
+          "reported": "Qoder.exe",
+          "name": "qoder.exe",
+          "created": "/Date(1795836342981)/",
+          "executable": "Qoder.exe"
+        },
+        {
+          "pid": 34548,
+          "reported": "[Insufficient Permissions]",
+          "name": "logonui.exe",
+          "created": "/Date(1795840054000)/",
+          "executable": null
+        }
+      ],
+      "shared_desktop_device": true,
+      "guard": "windows-metadata-reviewed-desktop-v2",
+      "waited_seconds": 0.0,
+      "self_pid": 9896
+    }
+  },
+  "early_late_payload_mismatch_frames": 0,
+  "exact_same_output_observed": true,
+  "end_epoch": 1795842256.5502508,
+  "warmup_ms": {
+    "score": [
+      668.5767999997552,
+      122.85539999993489,
+      228.06020000007265,
+      125.02810000023601,
+      74.80560000021796,
+      78.18549999956304,
+      227.60199999993347,
+      170.07350000039878,
+      104.87529999954859,
+      136.56730000002426,
+      97.33070000038424,
+      128.44899999981862,
+      129.25820000054955,
+      145.26680000017222,
+      88.20860000014363,
+      106.26479999973526,
+      116.40509999961068,
+      77.67929999954504,
+      160.67759999987175,
+      71.73890000012761,
+      94.88099999998667,
+      188.96640000002662,
+      120.9179999996195,
+      100.82019999936165,
+      100.03880000022036,
+      96.61609999966458,
+      93.99940000002971,
+      76.00769999953627,
+      128.0827999999019,
+      146.9569999999294,
+      103.85709999991377,
+      119.73969999962719,
+      178.30080000021553,
+      142.23149999997986,
+      117.93320000015228,
+      128.82040000022243,
+      173.49710000053165,
+      102.07329999957437,
+      126.0638999992807,
+      155.55900000072143,
+      124.9694999996791,
+      208.06619999984832,
+      113.092499999766,
+      124.0178999996715,
+      162.01360000013665,
+      123.91099999967992,
+      80.47770000030141,
+      98.02169999966281,
+      103.8314999996146,
+      117.85350000081962
+    ],
+    "early16": [
+      262.1022000002995,
+      232.33709999931307,
+      145.13440000064293,
+      130.1762000002782,
+      120.41469999985566,
+      117.35909999970318,
+      127.6266000004398,
+      116.5952000001198,
+      117.51959999946848,
+      113.60730000069452,
+      116.70109999977285,
+      129.90270000045712,
+      118.86149999918416,
+      129.31279999975231,
+      107.82879999987927,
+      129.07300000006217,
+      116.07850000018516,
+      118.90709999988758,
+      112.17570000007981,
+      100.65599999961705,
+      132.97139999940555,
+      135.7255000002624,
+      128.15060000048106,
+      137.87190000039118,
+      130.34609999976965,
+      117.29430000013963,
+      109.75309999957972,
+      105.3382000000056,
+      106.85759999978472,
+      118.4014999998908,
+      121.06760000006034,
+      125.41249999958382,
+      116.74920000041311,
+      115.37829999997484,
+      106.34709999976621,
+      109.31479999999283,
+      107.47799999990093,
+      114.49650000031397,
+      107.53340000064782,
+      117.96760000015638,
+      140.22440000007919,
+      121.67760000011185,
+      105.59640000064974,
+      113.55050000020128,
+      114.58969999966939,
+      104.00509999999485,
+      109.33900000054564,
+      101.02740000002086,
+      106.66959999980463,
+      116.03029999969294
+    ],
+    "dynamic": [
+      225.68869999940944,
+      259.071500000573,
+      203.5451000001558,
+      134.47360000009212,
+      117.48119999992923,
+      125.17289999959758,
+      187.65910000001895,
+      145.0769000002765,
+      110.61739999968268,
+      124.83260000044538,
+      117.05820000042877,
+      105.08209999989049,
+      126.25990000015008,
+      178.30299999968702,
+      121.66400000023714,
+      133.8644999996177,
+      128.93949999943288,
+      132.02819999969506,
+      161.99190000043018,
+      128.08159999985946,
+      108.42909999973926,
+      148.84040000015375,
+      188.34629999946628,
+      138.3879999993951,
+      132.05659999948693,
+      142.25720000013098,
+      126.1421999997765,
+      109.8095999996076,
+      117.63329999939742,
+      116.7673999998442,
+      122.39359999966837,
+      152.6174999999057,
+      143.07609999923443,
+      129.051700000673,
+      111.11470000014378,
+      118.43189999945025,
+      137.21179999993183,
+      131.23459999951592,
+      148.0916000000434,
+      139.61419999941427,
+      123.9463000001706,
+      143.2741000007809,
+      115.2261000006547,
+      133.76479999988078,
+      137.00620000054187,
+      128.1596000007994,
+      126.12470000021858,
+      103.38549999960378,
+      111.56940000000759,
+      109.68810000031226
+    ],
+    "ref": [
+      341.89340000011725,
+      426.6434000001027,
+      471.00570000020525,
+      436.4851999998791,
+      196.36929999978747,
+      218.1531999995059,
+      484.398799999326,
+      499.64970000019093,
+      395.5835000006118,
+      494.093299999804,
+      465.2742999996917,
+      496.9928999998956,
+      414.5077000002857,
+      484.3628999997236,
+      393.07800000005955,
+      482.58460000033665,
+      417.68020000017714,
+      202.59450000048673,
+      438.86939999993047,
+      315.028799999709,
+      334.3205000001035,
+      484.10170000079233,
+      461.07430000029126,
+      433.45660000068165,
+      490.5449000007138,
+      415.71620000013354,
+      411.60300000046846,
+      428.37130000043544,
+      440.5359000002136,
+      356.5246999996816,
+      423.93129999982193,
+      449.78400000036345,
+      493.35659999997006,
+      436.49310000000696,
+      418.8160000003336,
+      423.3414999998786,
+      415.16200000023673,
+      547.5168000002668,
+      358.4622999997009,
+      413.13069999978325,
+      407.2212999999465,
+      420.9664999998495,
+      407.6850999999806,
+      436.51130000034755,
+      464.7667999997793,
+      465.9841000002416,
+      412.9880000000412,
+      312.92149999990215,
+      404.90309999950114,
+      401.96819999982836
+    ],
+    "early20": [
+      370.4029000000446,
+      240.4577999996036,
+      136.26530000055936,
+      133.3879000003435,
+      115.21769999944809,
+      164.03669999999693,
+      133.17889999962063,
+      131.05469999936759,
+      116.35389999992185,
+      113.5883000006288,
+      117.13130000043748,
+      116.37010000049486,
+      112.06980000042677,
+      149.36199999920063,
+      147.48080000026675,
+      146.72310000059952,
+      117.86750000010215,
+      136.50570000027074,
+      133.97229999918636,
+      132.93100000009872,
+      122.58959999962826,
+      150.2530999996452,
+      133.6645999999746,
+      136.40339999983553,
+      139.33739999993122,
+      120.16469999980472,
+      118.09510000057344,
+      115.87280000003375,
+      140.98780000040279,
+      119.60939999971743,
+      112.48220000015863,
+      124.36049999996612,
+      129.23500000033528,
+      123.42269999953714,
+      114.23650000051566,
+      115.74949999976525,
+      142.52209999995102,
+      128.1146000001172,
+      116.08189999969909,
+      141.18239999970683,
+      130.4989000000205,
+      129.475700000512,
+      115.69670000062615,
+      124.21359999916604,
+      146.09070000005886,
+      118.97960000078456,
+      116.69269999947574,
+      118.39580000014394,
+      119.02719999943656,
+      115.4858999998396
+    ],
+    "late20": [
+      316.29639999937353,
+      581.4516000000367,
+      402.14970000033645,
+      372.4846000004618,
+      198.94620000013674,
+      184.6134000006714,
+      343.6052999995809,
+      410.75499999988097,
+      341.62040000046545,
+      376.26819999968575,
+      372.138100000484,
+      371.8544999992446,
+      430.8703999995487,
+      406.4087999995536,
+      385.5139000006602,
+      392.6358999997319,
+      384.5112999997582,
+      218.04410000004282,
+      373.8663000003726,
+      290.88529999989987,
+      339.21809999992547,
+      419.80770000009215,
+      382.2450999996363,
+      397.94789999996283,
+      414.7715999997672,
+      379.97750000067754,
+      391.31059999999707,
+      393.2852999996612,
+      395.10560000053374,
+      322.37850000001345,
+      380.835300000399,
+      430.995200000325,
+      413.65329999916867,
+      411.15330000047834,
+      379.2209000002913,
+      381.9906999997329,
+      396.67720000034024,
+      405.95329999996466,
+      410.0780999997369,
+      395.5180000002656,
+      412.71060000053694,
+      425.72070000005624,
+      382.1756999996069,
+      433.5187999995469,
+      390.19790000020294,
+      417.950899999596,
+      363.62110000027315,
+      301.23399999956746,
+      378.3482999997432,
+      349.7087999994619
+    ]
+  },
+  "early_saving_vs_late_percent": 66.37585505676088
+}

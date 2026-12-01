@@ -1,0 +1,844 @@
+{
+ "argv_scope": "command lines are kept as recorded, with machine-specific directories removed; each --out or --quality-root folder is one of the run directories published alongside this ledger",
+ "jobs": [
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "freeze",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--quality-root",
+    "experiment_leaf_v1"
+   ],
+   "label": "leaf_timing_freeze",
+   "marker": "manifest.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "capacity",
+    "--out",
+    "experiment_leaf_timing_v3"
+   ],
+   "label": "hardware_capacity_and_output_check",
+   "marker": "capacity.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "1"
+   ],
+   "label": "leaf1000_cuda_strategy_session1",
+   "marker": "leaf1000_cuda_strategy_session1.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "2"
+   ],
+   "label": "leaf1000_cuda_strategy_session2",
+   "marker": "leaf1000_cuda_strategy_session2.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "3"
+   ],
+   "label": "leaf1000_cuda_strategy_session3",
+   "marker": "leaf1000_cuda_strategy_session3.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "4"
+   ],
+   "label": "leaf1000_cuda_strategy_session4",
+   "marker": "leaf1000_cuda_strategy_session4.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "5"
+   ],
+   "label": "leaf1000_cuda_strategy_session5",
+   "marker": "leaf1000_cuda_strategy_session5.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf500",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "1"
+   ],
+   "label": "leaf500_cuda_strategy_session1",
+   "marker": "leaf500_cuda_strategy_session1.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf500",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "2"
+   ],
+   "label": "leaf500_cuda_strategy_session2",
+   "marker": "leaf500_cuda_strategy_session2.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf500",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "3"
+   ],
+   "label": "leaf500_cuda_strategy_session3",
+   "marker": "leaf500_cuda_strategy_session3.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf500",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "4"
+   ],
+   "label": "leaf500_cuda_strategy_session4",
+   "marker": "leaf500_cuda_strategy_session4.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf500",
+    "--device",
+    "cuda",
+    "--family",
+    "strategy",
+    "--slot",
+    "5"
+   ],
+   "label": "leaf500_cuda_strategy_session5",
+   "marker": "leaf500_cuda_strategy_session5.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "bridge",
+    "--slot",
+    "1"
+   ],
+   "label": "leaf1000_cuda_bridge_session1",
+   "marker": "leaf1000_cuda_bridge_session1.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "bridge",
+    "--slot",
+    "2"
+   ],
+   "label": "leaf1000_cuda_bridge_session2",
+   "marker": "leaf1000_cuda_bridge_session2.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "bridge",
+    "--slot",
+    "3"
+   ],
+   "label": "leaf1000_cuda_bridge_session3",
+   "marker": "leaf1000_cuda_bridge_session3.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "bridge",
+    "--slot",
+    "4"
+   ],
+   "label": "leaf1000_cuda_bridge_session4",
+   "marker": "leaf1000_cuda_bridge_session4.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cuda",
+    "--family",
+    "bridge",
+    "--slot",
+    "5"
+   ],
+   "label": "leaf1000_cuda_bridge_session5",
+   "marker": "leaf1000_cuda_bridge_session5.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cpu",
+    "--family",
+    "bridge",
+    "--slot",
+    "1"
+   ],
+   "label": "leaf1000_cpu_bridge_session1",
+   "marker": "leaf1000_cpu_bridge_session1.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cpu",
+    "--family",
+    "bridge",
+    "--slot",
+    "2"
+   ],
+   "label": "leaf1000_cpu_bridge_session2",
+   "marker": "leaf1000_cpu_bridge_session2.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cpu",
+    "--family",
+    "bridge",
+    "--slot",
+    "3"
+   ],
+   "label": "leaf1000_cpu_bridge_session3",
+   "marker": "leaf1000_cpu_bridge_session3.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cpu",
+    "--family",
+    "bridge",
+    "--slot",
+    "4"
+   ],
+   "label": "leaf1000_cpu_bridge_session4",
+   "marker": "leaf1000_cpu_bridge_session4.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "session",
+    "--out",
+    "experiment_leaf_timing_v3",
+    "--model",
+    "leaf1000",
+    "--device",
+    "cpu",
+    "--family",
+    "bridge",
+    "--slot",
+    "5"
+   ],
+   "label": "leaf1000_cpu_bridge_session5",
+   "marker": "leaf1000_cpu_bridge_session5.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_leaf_timing_v3.py",
+    "report",
+    "--out",
+    "experiment_leaf_timing_v3"
+   ],
+   "label": "leaf_timing_report",
+   "marker": "timing_summary.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "freeze",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--prepared",
+    "prepared",
+    "--model",
+    "coco-v1"
+   ],
+   "label": "coco_v1_freeze",
+   "marker": "manifest.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "smoke",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_smoke",
+   "marker": "smoke.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "cal-infer",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_calibration_infer",
+   "marker": "calibration_ref.done.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "select",
+    "--out",
+    "experiment_coco_v1_v4"
+   ],
+   "label": "coco_v1_freeze_budget_selection",
+   "marker": "policy.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "locked-infer",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_locked_infer",
+   "marker": "locked_prefix_check.done.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "locked-eval",
+    "--out",
+    "experiment_coco_v1_v4"
+   ],
+   "label": "coco_v1_locked_quality_verification",
+   "marker": "locked_evaluation.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "timing",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--session",
+    "1",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_timing_session1",
+   "marker": "timing_session1.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "timing",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--session",
+    "2",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_timing_session2",
+   "marker": "timing_session2.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "timing",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--session",
+    "3",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_timing_session3",
+   "marker": "timing_session3.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "timing",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--session",
+    "4",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_timing_session4",
+   "marker": "timing_session4.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "timing",
+    "--out",
+    "experiment_coco_v1_v4",
+    "--session",
+    "5",
+    "--cuda-ready"
+   ],
+   "label": "coco_v1_timing_session5",
+   "marker": "timing_session5.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_coco_budgets.py",
+    "timing-report",
+    "--out",
+    "experiment_coco_v1_v4"
+   ],
+   "label": "coco_v1_timing_report",
+   "marker": "timing_report.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "freeze",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--prepared",
+    "prepared",
+    "--model",
+    "yolo11n-seg",
+    "--weights",
+    "yolo11n-seg.pt"
+   ],
+   "label": "yolo11n_freeze",
+   "marker": "manifest.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "smoke",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_smoke",
+   "marker": "smoke.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "cal-infer",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_calibration_infer",
+   "marker": "calibration_ref.done.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "select",
+    "--out",
+    "experiment_yolo_coco_v4"
+   ],
+   "label": "yolo11n_freeze_budget_selection",
+   "marker": "policy.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "locked-infer",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_locked_infer",
+   "marker": "locked_prefix_check.done.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "locked-eval",
+    "--out",
+    "experiment_yolo_coco_v4"
+   ],
+   "label": "yolo11n_locked_quality_verification",
+   "marker": "locked_evaluation.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "timing",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--session",
+    "1",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_timing_session1",
+   "marker": "timing_session1.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "timing",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--session",
+    "2",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_timing_session2",
+   "marker": "timing_session2.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "timing",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--session",
+    "3",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_timing_session3",
+   "marker": "timing_session3.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "timing",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--session",
+    "4",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_timing_session4",
+   "marker": "timing_session4.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "timing",
+    "--out",
+    "experiment_yolo_coco_v4",
+    "--session",
+    "5",
+    "--cuda-ready"
+   ],
+   "label": "yolo11n_timing_session5",
+   "marker": "timing_session5.json"
+  },
+  {
+   "argv": [
+    "python.exe",
+    "-B",
+    "-u",
+    "src/run_yolo_coco.py",
+    "timing-report",
+    "--out",
+    "experiment_yolo_coco_v4"
+   ],
+   "label": "yolo11n_timing_report",
+   "marker": "timing_report.json"
+  }
+ ],
+ "launcher_sha256": "250d9a4c0560905853968b51cf0909331600a5f22afc6764f3aad56ba269a7a1",
+ "leaf_quality_manifest_sha256": "76332a14596382b338161260270f089b4d09d9abac9d387c41d0d6f2fc19f7b9",
+ "prepared_coco_manifest_sha256": "bcf75e45f37370e8f2338dddfef0887e91c917c528da2e2cfb29a64d4048d80e",
+ "scripts": {
+  "src/budget_runtime.py": "9bd8808eab05a467cc24cfd1dbd39ab30905e5bf66542bb77d85d6b399d0593f",
+  "src/evaluate_budgets.py": "bbc0d1d5b0ab4f250a14495aba6e50ad8aaf58ebb0d0e824b86f80e42cd9ce99",
+  "src/prepare_coco.py": "e230fa02978e79a6b5c79d1dde1028913030588f2de3792063e7d9433c9a0465",
+  "src/resource_guard.py": "ca3b58a4d3cc27e4b83a7a98aa159cfa6b3421ed2bd62ad977f73fe8390cb652",
+  "src/run_coco_budgets.py": "1637833605358e793254561d58e7bb0d1ed31c73364b918aeca147c44eb4214c",
+  "src/run_computing_queue_v4.py": "250d9a4c0560905853968b51cf0909331600a5f22afc6764f3aad56ba269a7a1",
+  "src/run_leaf_budgets.py": "8dfeb76f4bbfac62c45fe13c86092be07fa542a692d0375f660ee86e6618b66d",
+  "src/run_leaf_quality_queue.py": "57780b493ddca7fd3560716dae9951306fc5fb50b9c3bf51b061d666f3588056",
+  "src/run_leaf_timing_v3.py": "52046fda611b8b5d9dc21e01bbba39bd5ae7b033d3553a8ba2bad2e099e3380b",
+  "src/run_yolo_coco.py": "4b6c717460047ad237325c6ed9c141d4be8d777069bb240d5559dd2f8e38bc2a",
+  "src/runtime_coco.py": "d2ea9febd4c69a07109cf552eb54e9d95b424f2b14c80ed5da2b9da27abccfde",
+  "src/verify_leaf_results.py": "cf1099b894e1dbdf8e852b798684b66676b6f7a3c92bf7fa41cc52b7abf9a12c",
+  "src/verify_timing_sessions.py": "fc8825575236f749e3d863c2127796fcdd18171ee3431163743d2937ee88801b",
+  "src/yolo_runtime.py": "3a23e49bc0fd0fc73a156599fa26346efbf868e2aba7a85e316074a1ebf721d5"
+ },
+ "scripts_scope": "the queue pinned every file in the working directory at freeze time; this copy keeps the entries for the programs published here"
+}

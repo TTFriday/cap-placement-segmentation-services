@@ -1,0 +1,78 @@
+{
+  "threshold": 0.1,
+  "target_mean_masked": 20.0,
+  "matched_mean_masked": 18.600460564191135,
+  "delta": -1.3995394358088653,
+  "calibration_role": "V_SOURCE",
+  "reference_sha256": "7c5ce91f851184c8cb2c16ae9ee1aaf51abfda56c0ca5c3a475a93b84d0025f9",
+  "grid": [
+    {
+      "threshold": 0.001,
+      "mean_masked": 95.83304548071388
+    },
+    {
+      "threshold": 0.005,
+      "mean_masked": 77.98100172711571
+    },
+    {
+      "threshold": 0.01,
+      "mean_masked": 61.4594127806563
+    },
+    {
+      "threshold": 0.02,
+      "mean_masked": 44.6384571099597
+    },
+    {
+      "threshold": 0.03,
+      "mean_masked": 36.15716753022453
+    },
+    {
+      "threshold": 0.05,
+      "mean_masked": 27.297639608520438
+    },
+    {
+      "threshold": 0.075,
+      "mean_masked": 21.762809441565917
+    },
+    {
+      "threshold": 0.1,
+      "mean_masked": 18.600460564191135
+    },
+    {
+      "threshold": 0.15,
+      "mean_masked": 15.21301093839954
+    },
+    {
+      "threshold": 0.2,
+      "mean_masked": 13.328727691421992
+    },
+    {
+      "threshold": 0.3,
+      "mean_masked": 11.379965457685666
+    },
+    {
+      "threshold": 0.4,
+      "mean_masked": 10.350028785261946
+    },
+    {
+      "threshold": 0.5,
+      "mean_masked": 9.629245826137018
+    },
+    {
+      "threshold": 0.65,
+      "mean_masked": 8.797927461139896
+    },
+    {
+      "threshold": 0.8,
+      "mean_masked": 7.761658031088083
+    },
+    {
+      "threshold": 0.9,
+      "mean_masked": 6.3707541738629825
+    },
+    {
+      "threshold": 0.95,
+      "mean_masked": 4.7426597582038
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "device": "cpu",
+  "platform_processor": "Intel64 Family 6 Model 85 Stepping 7, GenuineIntel",
+  "model": "leaf1000",
+  "weight_sha256": "7c45e7eefb06aadb111b9b3262b49bc9019e48f665b78a2e3f1a8ee2d4c405dd",
+  "manifest_sha256": "76332a14596382b338161260270f089b4d09d9abac9d387c41d0d6f2fc19f7b9",
+  "cuda_contexts_begin": [],
+  "pid": 136964,
+  "diagnostic_only": true,
+  "checks": [
+    {
+      "image_id": "3871",
+      "candidates": 37,
+      "early_masked": 20,
+      "late_masked": 37,
+      "different_mask_RLE": 0
+    },
+    {
+      "image_id": "508",
+      "candidates": 96,
+      "early_masked": 20,
+      "late_masked": 96,
+      "different_mask_RLE": 0
+    },
+    {
+      "image_id": "11431",
+      "candidates": 100,
+      "early_masked": 20,
+      "late_masked": 100,
+      "different_mask_RLE": 0
+    },
+    {
+      "image_id": "8811",
+      "candidates": 100,
+      "early_masked": 20,
+      "late_masked": 100,
+      "different_mask_RLE": 0
+    }
+  ]
+}

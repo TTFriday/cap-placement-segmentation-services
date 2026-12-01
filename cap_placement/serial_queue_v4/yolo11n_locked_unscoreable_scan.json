@@ -1,0 +1,31 @@
+{
+ "generated_utc": "2026-11-28T11:30:46.087940+00:00",
+ "identifier_space": {
+  "deliveries_above_id_80": 23828,
+  "evaluated_categories": 80,
+  "max_category": 90
+ },
+ "image_ids_match_manifest_order": true,
+ "inputs": {
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "annotation_sha256_verified_against_manifest": true,
+  "locked_ref_sha256": "f33070b9cb37aef134647fe32ba3483fcd26bd364ad240982dca76b503fe66ef"
+ },
+ "mean_candidates": 70.3995,
+ "mean_delivered": 70.3995,
+ "mean_masked": 70.3995,
+ "model_mode": "yolo",
+ "rows": 4000,
+ "tool": "build_check/scan_locked_unscoreable.py --model yolo",
+ "unscoreable": {
+  "box_width_max": null,
+  "by_category": {},
+  "categories": 0,
+  "images": 0,
+  "instances": 0,
+  "max_rank": null,
+  "min_rank": null,
+  "score_max": null,
+  "score_min": null
+ }
+}

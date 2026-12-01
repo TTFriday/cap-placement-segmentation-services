@@ -1,0 +1,339 @@
+{
+ "completed": [
+  {
+   "completed": "2026-11-28T04:36:12.724933+00:00",
+   "label": "leaf_timing_freeze",
+   "log": "serial_queue_v3\\01_leaf_timing_freeze_attempt1.log",
+   "marker": "manifest.json",
+   "marker_sha256": "3e5315af87d71c81c7f4eb209b974cf0ae499134d222752741c44f7994daa111"
+  },
+  {
+   "completed": "2026-11-28T04:36:51.035225+00:00",
+   "label": "hardware_capacity_and_output_check",
+   "log": "serial_queue_v3\\02_hardware_capacity_and_output_check_attempt1.log",
+   "marker": "capacity.json",
+   "marker_sha256": "4db42643abb62cc23b2ad563e50d17aca188e185d87ee6e6923a46489d9a3cc0"
+  },
+  {
+   "completed": "2026-11-28T04:43:40.963968+00:00",
+   "label": "leaf1000_cuda_strategy_session1",
+   "log": "serial_queue_v3\\03_leaf1000_cuda_strategy_session1_attempt1.log",
+   "marker": "leaf1000_cuda_strategy_session1.json",
+   "marker_sha256": "ddb06fd618cffc37227c7fa30d239f62fece8ddd61493b9f97aefa918f267c21"
+  },
+  {
+   "completed": "2026-11-28T04:50:32.203460+00:00",
+   "label": "leaf1000_cuda_strategy_session2",
+   "log": "serial_queue_v3\\04_leaf1000_cuda_strategy_session2_attempt1.log",
+   "marker": "leaf1000_cuda_strategy_session2.json",
+   "marker_sha256": "4ca0a17906b35f8168b45d39f27c3c21c49179d6e91819438727e8b9d2fa182c"
+  },
+  {
+   "completed": "2026-11-28T04:57:24.713113+00:00",
+   "label": "leaf1000_cuda_strategy_session3",
+   "log": "serial_queue_v3\\05_leaf1000_cuda_strategy_session3_attempt1.log",
+   "marker": "leaf1000_cuda_strategy_session3.json",
+   "marker_sha256": "64cf93a6b28e34d47b705a80180e08590a48a7c7b35752294f9ad4d6baefaff2"
+  },
+  {
+   "completed": "2026-11-28T05:04:17.588407+00:00",
+   "label": "leaf1000_cuda_strategy_session4",
+   "log": "serial_queue_v3\\06_leaf1000_cuda_strategy_session4_attempt1.log",
+   "marker": "leaf1000_cuda_strategy_session4.json",
+   "marker_sha256": "524426135fe3f90906e3f4d245ae41a7f135074199694cbfdf53fffde02c6e45"
+  },
+  {
+   "completed": "2026-11-28T05:11:10.954805+00:00",
+   "label": "leaf1000_cuda_strategy_session5",
+   "log": "serial_queue_v3\\07_leaf1000_cuda_strategy_session5_attempt1.log",
+   "marker": "leaf1000_cuda_strategy_session5.json",
+   "marker_sha256": "ebcf5ea4658f8b9f60b2cd454f1a79071ea1c293d3a2270b6a72c6e39dd7ce1e"
+  },
+  {
+   "completed": "2026-11-28T05:18:16.427067+00:00",
+   "label": "leaf500_cuda_strategy_session1",
+   "log": "serial_queue_v3\\08_leaf500_cuda_strategy_session1_attempt1.log",
+   "marker": "leaf500_cuda_strategy_session1.json",
+   "marker_sha256": "71d10978437ffe428989ff0101b4b2e27e593f0f15b98a51e8c7b8ef30cae5d8"
+  },
+  {
+   "completed": "2026-11-28T05:25:20.827358+00:00",
+   "label": "leaf500_cuda_strategy_session2",
+   "log": "serial_queue_v3\\09_leaf500_cuda_strategy_session2_attempt1.log",
+   "marker": "leaf500_cuda_strategy_session2.json",
+   "marker_sha256": "fb1d86a3551a2efd8d415308c124a197e7419a4850fee15b38ed744397f9f07a"
+  },
+  {
+   "completed": "2026-11-28T05:32:25.164151+00:00",
+   "label": "leaf500_cuda_strategy_session3",
+   "log": "serial_queue_v3\\10_leaf500_cuda_strategy_session3_attempt1.log",
+   "marker": "leaf500_cuda_strategy_session3.json",
+   "marker_sha256": "a6d32b8d10d65ed19b657bb6b3e61fed992635c0f9fb5f9573f680ace53c10ca"
+  },
+  {
+   "completed": "2026-11-28T05:39:27.056037+00:00",
+   "label": "leaf500_cuda_strategy_session4",
+   "log": "serial_queue_v3\\11_leaf500_cuda_strategy_session4_attempt1.log",
+   "marker": "leaf500_cuda_strategy_session4.json",
+   "marker_sha256": "c07a1b458004ae1292ff17e89a351fe5b09290a44b7083fca8da44e6d7ce95c1"
+  },
+  {
+   "completed": "2026-11-28T05:46:29.562899+00:00",
+   "label": "leaf500_cuda_strategy_session5",
+   "log": "serial_queue_v3\\12_leaf500_cuda_strategy_session5_attempt1.log",
+   "marker": "leaf500_cuda_strategy_session5.json",
+   "marker_sha256": "bada3fc063c074987a0fa10e37246afc17bf24f632cd2cface5132ad477f0778"
+  },
+  {
+   "completed": "2026-11-28T05:51:27.242707+00:00",
+   "label": "leaf1000_cuda_bridge_session1",
+   "log": "serial_queue_v3\\13_leaf1000_cuda_bridge_session1_attempt1.log",
+   "marker": "leaf1000_cuda_bridge_session1.json",
+   "marker_sha256": "8d6e0d7a2b6235f3aa8dae3cb05d33529c86649d3a22c82b1752eb8dc93d5ea4"
+  },
+  {
+   "completed": "2026-11-28T05:56:25.045818+00:00",
+   "label": "leaf1000_cuda_bridge_session2",
+   "log": "serial_queue_v3\\14_leaf1000_cuda_bridge_session2_attempt1.log",
+   "marker": "leaf1000_cuda_bridge_session2.json",
+   "marker_sha256": "3750e5a3fe5af665e9472dd4287909a46bbcab34f8fe6a2e47a56bfd1727534c"
+  },
+  {
+   "completed": "2026-11-28T06:01:22.566213+00:00",
+   "label": "leaf1000_cuda_bridge_session3",
+   "log": "serial_queue_v3\\15_leaf1000_cuda_bridge_session3_attempt1.log",
+   "marker": "leaf1000_cuda_bridge_session3.json",
+   "marker_sha256": "3936a7371ac506099da48f518d08ffe1e3c7fb9302e8e078f7d0ce965bd16316"
+  },
+  {
+   "completed": "2026-11-28T06:06:20.321660+00:00",
+   "label": "leaf1000_cuda_bridge_session4",
+   "log": "serial_queue_v3\\16_leaf1000_cuda_bridge_session4_attempt1.log",
+   "marker": "leaf1000_cuda_bridge_session4.json",
+   "marker_sha256": "26d21467762077a96049257f326e0fd0ab6d8daf1395eb8a5890e96f753a0a6a"
+  },
+  {
+   "completed": "2026-11-28T06:11:15.640400+00:00",
+   "label": "leaf1000_cuda_bridge_session5",
+   "log": "serial_queue_v3\\17_leaf1000_cuda_bridge_session5_attempt1.log",
+   "marker": "leaf1000_cuda_bridge_session5.json",
+   "marker_sha256": "8847dcd214f722947e99e705268a2c1f09aa85f58194ddbd6ac7e9e5a9162ae3"
+  },
+  {
+   "completed": "2026-11-28T06:29:36.679062+00:00",
+   "label": "leaf1000_cpu_bridge_session1",
+   "log": "serial_queue_v3\\18_leaf1000_cpu_bridge_session1_attempt1.log",
+   "marker": "leaf1000_cpu_bridge_session1.json",
+   "marker_sha256": "d7495a5c23d05fb31f282f78296e9f049b9a1775353674931af7ef94f82172a9"
+  },
+  {
+   "completed": "2026-11-28T06:47:32.438108+00:00",
+   "label": "leaf1000_cpu_bridge_session2",
+   "log": "serial_queue_v3\\19_leaf1000_cpu_bridge_session2_attempt1.log",
+   "marker": "leaf1000_cpu_bridge_session2.json",
+   "marker_sha256": "b03d338f294b60794633ea567770536b65ce81e77cb2c69e21b582977269463a"
+  },
+  {
+   "completed": "2026-11-28T07:05:36.582044+00:00",
+   "label": "leaf1000_cpu_bridge_session3",
+   "log": "serial_queue_v3\\20_leaf1000_cpu_bridge_session3_attempt1.log",
+   "marker": "leaf1000_cpu_bridge_session3.json",
+   "marker_sha256": "431d3a69afe832419e57f4fe4f69f2490bc54195d63a542669be118835f02d97"
+  },
+  {
+   "completed": "2026-11-28T07:23:52.503503+00:00",
+   "label": "leaf1000_cpu_bridge_session4",
+   "log": "serial_queue_v3\\21_leaf1000_cpu_bridge_session4_attempt1.log",
+   "marker": "leaf1000_cpu_bridge_session4.json",
+   "marker_sha256": "0f9a6edc3185d71fb6f4de6b5b12c74ca2db543d83003a5e4157db7a4077b8ac"
+  },
+  {
+   "completed": "2026-11-28T07:41:48.455075+00:00",
+   "label": "leaf1000_cpu_bridge_session5",
+   "log": "serial_queue_v3\\22_leaf1000_cpu_bridge_session5_attempt1.log",
+   "marker": "leaf1000_cpu_bridge_session5.json",
+   "marker_sha256": "2a6c5fd5f409c25d2a57da0559dfc3a7d4b2754485edfb92232bac9e75e57dab"
+  },
+  {
+   "completed": "2026-11-28T07:41:56.335440+00:00",
+   "label": "leaf_timing_report",
+   "log": "serial_queue_v3\\23_leaf_timing_report_attempt1.log",
+   "marker": "timing_summary.json",
+   "marker_sha256": "317ee4d9e8273b887430438b6c27751c889082eec536e71272888e974dc96d64"
+  },
+  {
+   "completed": "2026-11-28T08:00:25.478524+00:00",
+   "label": "coco_v1_freeze",
+   "log": "serial_queue_v4\\24_coco_v1_freeze_attempt1.log",
+   "marker": "manifest.json",
+   "marker_sha256": "46afd4c0ece1a3c95ae9b9ab755a0e86d9f5eae3ccbffe33539ab22e2f5ceeb4"
+  },
+  {
+   "completed": "2026-11-28T08:00:44.037448+00:00",
+   "label": "coco_v1_smoke",
+   "log": "serial_queue_v4\\25_coco_v1_smoke_attempt1.log",
+   "marker": "smoke.json",
+   "marker_sha256": "c639ad1c03e4701679bd74e7fe8fc3f55682ba7028cfa806faf99f6acff54be6"
+  },
+  {
+   "completed": "2026-11-28T08:07:30.512457+00:00",
+   "label": "coco_v1_calibration_infer",
+   "log": "serial_queue_v4\\26_coco_v1_calibration_infer_attempt1.log",
+   "marker": "calibration_ref.done.json",
+   "marker_sha256": "9b31b8028ef0f061e9256f2ab1a24fc4ad33862525bef577fc71f611179af0b0"
+  },
+  {
+   "completed": "2026-11-28T08:08:37.884208+00:00",
+   "label": "coco_v1_freeze_budget_selection",
+   "log": "serial_queue_v4\\27_coco_v1_freeze_budget_selection_attempt1.log",
+   "marker": "policy.json",
+   "marker_sha256": "aa45a7830bab66d4f8ed079ec870e5a33310d6c353c3ca90475d7a39631db8e5"
+  },
+  {
+   "completed": "2026-11-28T09:29:12.386375+00:00",
+   "label": "coco_v1_locked_infer",
+   "log": "serial_queue_v4\\28_coco_v1_locked_infer_attempt1.log",
+   "marker": "locked_prefix_check.done.json",
+   "marker_sha256": "2377ae1c8cff9ad6ce38e973df37c7bfd733acccca40ee3a5abe560bf750e520"
+  },
+  {
+   "completed": "2026-11-28T09:38:39.782721+00:00",
+   "label": "coco_v1_locked_quality_verification",
+   "log": "serial_queue_v4\\29_coco_v1_locked_quality_verification_attempt1.log",
+   "marker": "locked_evaluation.json",
+   "marker_sha256": "eb8b8371b23e664ce53a3915301b2be1934cd25ce251bae936f0347f06015d5a"
+  },
+  {
+   "completed": "2026-11-28T09:49:15.623117+00:00",
+   "label": "coco_v1_timing_session1",
+   "log": "serial_queue_v4\\30_coco_v1_timing_session1_attempt1.log",
+   "marker": "timing_session1.json",
+   "marker_sha256": "f4eda964733423daae8d5edc7cfc39c695e80dc088d6f343e90312917f9dc3bb"
+  },
+  {
+   "completed": "2026-11-28T09:59:49.737639+00:00",
+   "label": "coco_v1_timing_session2",
+   "log": "serial_queue_v4\\31_coco_v1_timing_session2_attempt1.log",
+   "marker": "timing_session2.json",
+   "marker_sha256": "d5e811a1f3b60fe599ebe65b4a816bb9f00cfaaa975ffefa1bca40218bf1fd9b"
+  },
+  {
+   "completed": "2026-11-28T10:10:21.868777+00:00",
+   "label": "coco_v1_timing_session3",
+   "log": "serial_queue_v4\\32_coco_v1_timing_session3_attempt1.log",
+   "marker": "timing_session3.json",
+   "marker_sha256": "6a46a16b5fcbfcf93cf2bac297cf878ad1b871cbf66137bbcac6b619f68b4f2a"
+  },
+  {
+   "completed": "2026-11-28T10:20:53.630363+00:00",
+   "label": "coco_v1_timing_session4",
+   "log": "serial_queue_v4\\33_coco_v1_timing_session4_attempt1.log",
+   "marker": "timing_session4.json",
+   "marker_sha256": "8020721a32c6c86703bf10ead09fa2c79ed50dc7bb93f61109cb83c187050c6b"
+  },
+  {
+   "completed": "2026-11-28T10:31:24.616503+00:00",
+   "label": "coco_v1_timing_session5",
+   "log": "serial_queue_v4\\34_coco_v1_timing_session5_attempt1.log",
+   "marker": "timing_session5.json",
+   "marker_sha256": "6e0561486752dfd70fd4ec971605b588e612a87a1598eb9bc0bd995ec538cae5"
+  },
+  {
+   "completed": "2026-11-28T10:31:25.788602+00:00",
+   "label": "coco_v1_timing_report",
+   "log": "serial_queue_v4\\35_coco_v1_timing_report_attempt1.log",
+   "marker": "timing_report.json",
+   "marker_sha256": "e692783fa85534820df01afd044d628c2f39b2dbe929b693cf9da2df88c68a88"
+  },
+  {
+   "completed": "2026-11-28T10:32:23.032370+00:00",
+   "label": "yolo11n_freeze",
+   "log": "serial_queue_v4\\36_yolo11n_freeze_attempt1.log",
+   "marker": "manifest.json",
+   "marker_sha256": "f1c605635c129842edd5e013f43592643f1c098326f461d6606ac6f4a96cc749"
+  },
+  {
+   "completed": "2026-11-28T10:33:09.914090+00:00",
+   "label": "yolo11n_smoke",
+   "log": "serial_queue_v4\\37_yolo11n_smoke_attempt1.log",
+   "marker": "smoke.json",
+   "marker_sha256": "0017b7e872636c7dcbc25987950bed7133421479656053e89d2c8c888d67b268"
+  },
+  {
+   "completed": "2026-11-28T10:35:23.564799+00:00",
+   "label": "yolo11n_calibration_infer",
+   "log": "serial_queue_v4\\38_yolo11n_calibration_infer_attempt1.log",
+   "marker": "calibration_ref.done.json",
+   "marker_sha256": "be3c3305d35c99a11bdcd67e31301930953babb7dac57cc6b4ff5d0a52e0459e"
+  },
+  {
+   "completed": "2026-11-28T10:37:18.353641+00:00",
+   "label": "yolo11n_freeze_budget_selection",
+   "log": "serial_queue_v4\\39_yolo11n_freeze_budget_selection_attempt1.log",
+   "marker": "policy.json",
+   "marker_sha256": "1cc354e54b99fbc0479dd0226d94b11bf1bbf0883dd7ac3e1c85ba83badd01d5"
+  },
+  {
+   "completed": "2026-11-28T10:57:52.139613+00:00",
+   "label": "yolo11n_locked_infer",
+   "log": "serial_queue_v4\\40_yolo11n_locked_infer_attempt1.log",
+   "marker": "locked_prefix_check.done.json",
+   "marker_sha256": "daaa26e02459176d6952b3ad7ba46ce029472b35d8c8b0c72cb24cdf8bb4d387"
+  },
+  {
+   "completed": "2026-11-28T11:08:48.755873+00:00",
+   "label": "yolo11n_locked_quality_verification",
+   "log": "serial_queue_v4\\41_yolo11n_locked_quality_verification_attempt1.log",
+   "marker": "locked_evaluation.json",
+   "marker_sha256": "d0ce8dfb3d90d35b4629d5640be0e7681f33d82fb66341842eafd58c55b13126"
+  },
+  {
+   "completed": "2026-11-28T11:12:23.012371+00:00",
+   "label": "yolo11n_timing_session1",
+   "log": "serial_queue_v4\\42_yolo11n_timing_session1_attempt1.log",
+   "marker": "timing_session1.json",
+   "marker_sha256": "0c657d34ab7d4fa183fd409984836178f43ef7bc820ff65989046f57a6d7c754"
+  },
+  {
+   "completed": "2026-11-28T11:15:57.966462+00:00",
+   "label": "yolo11n_timing_session2",
+   "log": "serial_queue_v4\\43_yolo11n_timing_session2_attempt1.log",
+   "marker": "timing_session2.json",
+   "marker_sha256": "8c6633e8d129137af14d88890332cb70f1c422c4d201de572c7e1f622644824b"
+  },
+  {
+   "completed": "2026-11-28T11:19:33.018328+00:00",
+   "label": "yolo11n_timing_session3",
+   "log": "serial_queue_v4\\44_yolo11n_timing_session3_attempt1.log",
+   "marker": "timing_session3.json",
+   "marker_sha256": "ad98835ce1e40be5da5a3df9287d4de93bffcacb44ece4a9b08799d41e6dd517"
+  },
+  {
+   "completed": "2026-11-28T11:23:04.449061+00:00",
+   "label": "yolo11n_timing_session4",
+   "log": "serial_queue_v4\\45_yolo11n_timing_session4_attempt1.log",
+   "marker": "timing_session4.json",
+   "marker_sha256": "bc18d28af8fb1c1df79f047cf22ea4d80c34969ef98a723178a3d3c9fdc2b47c"
+  },
+  {
+   "completed": "2026-11-28T11:26:36.276660+00:00",
+   "label": "yolo11n_timing_session5",
+   "log": "serial_queue_v4\\46_yolo11n_timing_session5_attempt1.log",
+   "marker": "timing_session5.json",
+   "marker_sha256": "856880d4f470199fd6f0f65103b79c28f54a159d4c4e874d392c1a701fcf809b"
+  },
+  {
+   "completed": "2026-11-28T11:27:39.743941+00:00",
+   "label": "yolo11n_timing_report",
+   "log": "serial_queue_v4\\47_yolo11n_timing_report_attempt1.log",
+   "marker": "timing_report.json",
+   "marker_sha256": "04ee2d2a3a70cd6186ace8e9674c0779699f8d1d765cf969e3a840beb47f1259"
+  }
+ ],
+ "elapsed_seconds": 12455.890208244324,
+ "next": "independent final tables/figures/manuscript; experiments do not automatically imply a finished paper",
+ "pid": 3188,
+ "state": "complete",
+ "total": 47,
+ "updated": "2026-11-28T11:27:39.744846+00:00"
+}

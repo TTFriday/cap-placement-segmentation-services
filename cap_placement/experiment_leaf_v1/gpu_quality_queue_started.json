@@ -1,0 +1,20 @@
+{
+  "start": "2026-11-26T15:11:15.903783+00:00",
+  "pid": 131200,
+  "manifest_sha256": "76332a14596382b338161260270f089b4d09d9abac9d387c41d0d6f2fc19f7b9",
+  "launcher_sha256": "57780b493ddca7fd3560716dae9951306fc5fb50b9c3bf51b061d666f3588056",
+  "models": [
+    "leaf1000",
+    "leaf500"
+  ],
+  "arms": [
+    "ref",
+    "early20",
+    "late20",
+    "score",
+    "early30",
+    "early16",
+    "dynamic"
+  ],
+  "no_timing_claim": true
+}
