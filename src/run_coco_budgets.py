@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Computing COCO val2017 follow-up: one immutable run directory per model.
+"""COCO val2017 follow-up in the cap-placement study: one immutable run directory per model.
 
 Use prepare_coco.py first. No downloads. GPU phases require --cuda-ready only
 AFTER checking the Leaf queue's completion and actual processes. Run sessions

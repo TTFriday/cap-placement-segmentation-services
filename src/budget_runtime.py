@@ -1,4 +1,4 @@
-"""Matched-output service runner for the Computing replication, batch size one.
+"""Matched-output service runner for the cap-placement study, batch size one.
 
 Original project imports are read-only. Nothing downloads or runs on import.
 The cap-100 candidate list is the shared upstream contract, not uncapped NMS.

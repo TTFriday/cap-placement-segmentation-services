@@ -13,8 +13,8 @@ with a smaller response, while an early cap measured against a late cap at the s
 value isolates the placement itself. This repository contains the paired
 measurement for that distinction.
 
-The work appears as "Output-Workload Control in Instance Segmentation Services:
-A Paired Evaluation of Cap Placement".
+The study is written up as "Output-Cap Placement for Efficient Instance
+Segmentation Services: A Paired Performance Study".
 
 ## Contents
 
@@ -152,6 +152,9 @@ Per-frame prediction streams (about 250 MB of JSONL for the locked COCO roles),
 dataset media, model checkpoints, interrupted attempts, smoke runs, console
 transcripts and machine snapshots. `cap_placement/serial_queue_v4/frozen_queue.json`
 and `status.json` record which jobs ran, in what order, and with which digests.
+The internal study plan is not redistributed either, so a fresh `freeze` writes
+`plan_sha256: null` while the archived manifests keep the digest of the plan as it
+stood when those runs were made.
 
 ## Scope
 

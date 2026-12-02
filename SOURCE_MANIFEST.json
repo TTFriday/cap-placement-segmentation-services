@@ -9,7 +9,7 @@
   },
   {
    "published_path": "README.md",
-   "published_sha256": "2a5cb7e4d7bc049bb5820522cfcf9fa39250dfd2275f3b677bd5f065cde8b544",
+   "published_sha256": "8071b4094f3c19c0415498f2a69c247c1c50b4f7d8a70633870b47c278645516",
    "source_path": null,
    "source_sha256": null,
    "transformation": "generated"
@@ -1072,10 +1072,10 @@
   },
   {
    "published_path": "src/budget_runtime.py",
-   "published_sha256": "b51b1bd3ac53f2129a5961b950a18ea79a7d545b55fe34711fcc9f24296c3857",
+   "published_sha256": "fdd4b2fc3f0584408f9b587babd1c663f226f4da9fbbc58f8b073ffd763a84cf",
    "source_path": "budget_runtime.py",
    "source_sha256": "9bd8808eab05a467cc24cfd1dbd39ab30905e5bf66542bb77d85d6b399d0593f",
-   "transformation": "layout reference updated"
+   "transformation": "layout reference updated, docstring named after the study"
   },
   {
    "published_path": "src/check_release_digests.py",
@@ -1141,10 +1141,10 @@
   },
   {
    "published_path": "src/run_coco_budgets.py",
-   "published_sha256": "56b1f296cb060b170a3bf921c3ac2f88315cf7d43b3c84ebe8a962164eb3b8e2",
+   "published_sha256": "698bfda300539aaa48d52f8bed662a40706c6c95eb135341e07e9ef77824113e",
    "source_path": "run_coco_budgets.py",
    "source_sha256": "1637833605358e793254561d58e7bb0d1ed31c73364b918aeca147c44eb4214c",
-   "transformation": "layout reference updated"
+   "transformation": "layout reference updated, unpublished plan reference removed, docstring named after the study"
   },
   {
    "published_path": "src/run_computing_queue_v4.py",
@@ -1155,10 +1155,10 @@
   },
   {
    "published_path": "src/run_leaf_budgets.py",
-   "published_sha256": "8dfeb76f4bbfac62c45fe13c86092be07fa542a692d0375f660ee86e6618b66d",
+   "published_sha256": "e46958f511e5d8e9281a4e0c1cfb3b5cb39b50be14abc1eed6eb134df52abc1c",
    "source_path": "run_leaf_budgets.py",
    "source_sha256": "8dfeb76f4bbfac62c45fe13c86092be07fa542a692d0375f660ee86e6618b66d",
-   "transformation": "verbatim"
+   "transformation": "docstring named after the study, unpublished plan digest made optional; protocol and measurement code unchanged"
   },
   {
    "published_path": "src/run_leaf_quality_queue.py",

@@ -1,4 +1,4 @@
-"""Freeze and run leaf-side Computing replication (no COCO/held-out data)."""
+"""Freeze and run the leaf-side cap-placement replication (no COCO/held-out data)."""
 from __future__ import annotations
 
 import argparse
@@ -94,6 +94,16 @@ def timing_ids(rows, n):
     return ids
 
 
+def plan_digest():
+    """Digest of the frozen study plan, or null when the plan is not redistributed.
+
+    A run from this package finds no plan file and records null, while every other
+    field of the manifest pins an input the package does carry.
+    """
+    plans = sorted(Path(__file__).parent.glob("*_study_plan.txt"))
+    return sha(plans[0]) if plans else None
+
+
 def freeze(out):
     rows = input_rows()
     ready = json.loads(SHARED_FILES["readiness"].read_text(encoding="utf-8"))
@@ -104,7 +114,7 @@ def freeze(out):
     manifest = {"protocol": "computing-leaf-matched-caps-v1", "seed": SEED, "scale": 640, "fp32": True,
                 "device_threads": 4, "model_steps": {"leaf1000": 1000, "leaf500": 500},
                 "versions": rt.jp.versions(), "source_sha256": {p.as_posix(): sha(p) for p in SOURCE_FILES},
-                "plan_sha256": sha(next(Path(__file__).parent.glob("Computing_*方案.txt"))),
+                "plan_sha256": plan_digest(),
                 "inputs": {k: sha(p) for k, p in SHARED_FILES.items()},
                 "weights": {model: sha(rt.weights_path(model)) for model in ("leaf1000", "leaf500")},
                 "roles": list(ROLES), "quality_ids": [r["image_id"] for r in rows],

@@ -1,5 +1,5 @@
 26adf76f0445122169c91c9c7f36900ee373cce0  DATA_SOURCES.md
-b7905bfe5ba44ab61e2e2181207b9e775a5dc77f  README.md
+e1265fee6571d4af3c94bff805ec3e8e6d287001  README.md
 619022e8eace5f4161b0f52695026f62151b59d3  THIRD_PARTY_NOTICES/DATASET_LICENSE.md
 d3e4a663bfee371c4ac6a7b13034cdd018bf2305  cap_placement/experiment_coco_v1_v4/calibration_ref.done.json
 d07b30d2888d8d8e275d2663c1277ab88f3e03dd  cap_placement/experiment_coco_v1_v4/calibration_ref.run.json
@@ -148,7 +148,7 @@ a6baba163d8587dfed5cd57b8bbffa74a991ed96  requirements.txt
 fe7f32f674e1988b014cd81c9618cea9fa2966e8  requirements_yolo.txt
 a001cc4d51fd6975eb0cb779bf05611bff20b736  shared/inventory_provenance.json
 7abe9e8b3d49fecd3be5c3f9008b3c2e5ebdce29  shared/pilot_inventory.csv
-708b9eb37d5049a38cb311a9e4d6e38066bd0a75  src/budget_runtime.py
+8365b56a6ede01667419618f834fbfed8237db2e  src/budget_runtime.py
 6cc0a2778431a0a3ac5c7750314a3f96f14678bc  src/check_release_digests.py
 a0e2c498192317a97eed773a1ee9df4a4ecedf55  src/evaluate_budgets.py
 0af9e9d9f84b6cde9cd0d6ceb18a705fd2f49d8e  src/jrtip_pilot.py
@@ -157,9 +157,9 @@ a880feb0095fc4667778733209b85364f8a16692  src/mva_pilot.py
 886dc3641c743d790d9f5afb4bbf62a2c8a12491  src/prepare_coco.py
 d0dc014f47da60b7f751f07bcfde4cc7c59ed39c  src/prepare_pilot_inventory.py
 dd9ba038dc8d89cb8ba5658714a828a9148bd356  src/resource_guard.py
-785993d3be72e987a08b1ac2f2b72d95a522539a  src/run_coco_budgets.py
+4de0e7175b8659afb39b7273ed2d0cf9aa84f89b  src/run_coco_budgets.py
 044b01de2992cdf1c10d5ca2b5fc5e52410c67e5  src/run_computing_queue_v4.py
-f7c43781d80e7c9d3777cc7346c10c3c341b4c5f  src/run_leaf_budgets.py
+d15688e6c8fd1bf4d7cdbb1d8f1abc86aeebb291  src/run_leaf_budgets.py
 8c06104b3ab366773a6182f9398315ca70c09b08  src/run_leaf_quality_queue.py
 6929a46e9863da5b3312653295c82f73681a0a46  src/run_leaf_timing_v3.py
 12e980ca8f25d3e6417c43d01c1d0397a79c8d75  src/run_yolo_coco.py
